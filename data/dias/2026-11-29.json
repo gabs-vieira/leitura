@@ -1,0 +1,122 @@
+{
+  "deep": {
+    "data": "2026-11-29",
+    "titulo": "Just pick the smarter model",
+    "link": "https://seangoedecke.com/just-pick-the-smarter-model/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models 1 are already smart enough for any task you might want.” Choosing the smallest possible model for the…",
+    "minutos": 3,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Post-quantum cryptography is breaking government censors",
+        "link": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+        "fonte": "Lobsters",
+        "data": "2026-11-29T17:12:33+00:00"
+      },
+      {
+        "titulo": "Pitch: fizemos um cardápio digital em que o pedido chega pronto no WhatsApp, sem taxa por pedido",
+        "link": "https://www.tabnews.com.br/maisdennis/pitch-fizemos-um-cardapio-digital-em-que-o-pedido-chega-pronto-no-whatsapp-sem-taxa-por-pedido",
+        "fonte": "TabNews",
+        "data": "2026-11-29T17:08:35+00:00"
+      },
+      {
+        "titulo": "Desenvolvi sozinho um software de streaming com engine própria em C++, interface em Rust e direção independente de múltiplos canvases",
+        "link": "https://www.tabnews.com.br/Rk7gamerYT/desenvolvi-sozinho-um-software-de-streaming-com-engine-propria-em-c-interface-em-rust-e-direcao-independente-de-multiplos-canvases",
+        "fonte": "TabNews",
+        "data": "2026-11-29T17:06:27+00:00"
+      },
+      {
+        "titulo": "Would you reconsider your Tufte CSS sidenotes?",
+        "link": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+        "fonte": "Lobsters",
+        "data": "2026-11-29T16:39:03+00:00"
+      },
+      {
+        "titulo": "Pitch: Fez seu app no Lovable (ou Bolt, Base44)? 6 checagens de segurança antes de colocar cliente de verdade nele",
+        "link": "https://www.tabnews.com.br/AndersonGuardian/pitch-fez-seu-app-no-lovable-ou-bolt-base44-6-checagens-de-seguranca-antes-de-colocar-cliente-de-verdade-nele",
+        "fonte": "TabNews",
+        "data": "2026-11-29T16:29:21+00:00"
+      },
+      {
+        "titulo": "An exhaustive review of design tool hover areas",
+        "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "fonte": "Lobsters",
+        "data": "2026-11-29T16:16:40+00:00"
+      },
+      {
+        "titulo": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+        "link": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+        "fonte": "Lobsters",
+        "data": "2026-11-29T16:06:27+00:00"
+      },
+      {
+        "titulo": "Everyone Here Is a Person",
+        "link": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/",
+        "fonte": "Lobsters",
+        "data": "2026-11-29T15:22:30+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: serializable_buffers",
+        "link": "https://postgr.es/p/9EE",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-29T02:00:00+00:00"
+      },
+      {
+        "titulo": "Hollis Varden: Upserts, partitions, triggers and string matching on PostgreSQL 18",
+        "link": "https://postgr.es/p/9EF",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-29T00:00:00+00:00"
+      },
+      {
+        "titulo": "Ryan Lambert: Postgres 19 Upgrade from Postgres 15",
+        "link": "https://postgr.es/p/9ED",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-28T05:01:00+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: send_abort_for_crash and send_abort_for_kill",
+        "link": "https://postgr.es/p/9EA",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-28T02:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "fonte": "Simon Willison",
+        "data": "2026-11-28T17:45:40+00:00"
+      },
+      {
+        "titulo": "datasette-charts-pie 0.1a0",
+        "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+        "fonte": "Simon Willison",
+        "data": "2026-11-28T06:28:23+00:00"
+      },
+      {
+        "titulo": "[AINews] Inside the exploding Coding Data Market",
+        "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "fonte": "Latent Space",
+        "data": "2026-11-28T03:45:59+00:00"
+      },
+      {
+        "titulo": "datasette-charts 0.4a0",
+        "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+        "fonte": "Simon Willison",
+        "data": "2026-11-27T23:57:17+00:00"
+      },
+      {
+        "titulo": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+        "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "fonte": "Latent Space",
+        "data": "2026-11-27T22:19:18+00:00"
+      }
+    ]
+  }
+}
