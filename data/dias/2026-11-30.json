@@ -1,0 +1,154 @@
+{
+  "deep": {
+    "data": "2026-11-30",
+    "titulo": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "fonte": "Netflix TechBlog",
+    "tema": "Backend",
+    "resumo": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced…",
+    "minutos": 8,
+    "pergunta": "Explique a ideia central em 3 frases, como se fosse pra um colega júnior."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Quanta RAM e VRAM você precisa para rodar um LLM local? A conta de cabeça",
+        "link": "https://www.tabnews.com.br/alexmorganai/quanta-ram-e-vram-voce-precisa-para-rodar-um-llm-local-a-conta-de-cabeca",
+        "fonte": "TabNews",
+        "data": "2026-11-30T21:38:55+00:00"
+      },
+      {
+        "titulo": "Contei autor-dia por pessoa em 14 meses de um repositório “com equipe dedicada”: 1,9 dia por semana e 58% depois das 20h",
+        "link": "https://www.tabnews.com.br/revinsoftware/contei-autor-dia-por-pessoa-em-14-meses-de-um-repositorio-com-equipe-dedicada-1-9-dia-por-semana-e-58-por-cento-depois-das-20h",
+        "fonte": "TabNews",
+        "data": "2026-11-30T21:31:05+00:00"
+      },
+      {
+        "titulo": "Como funciona o PIX copia e cola por dentro (e uma biblioteca Python para gerar o seu)",
+        "link": "https://www.tabnews.com.br/clauwebmartins/como-funciona-o-pix-copia-e-cola-por-dentro-e-uma-biblioteca-python-para-gerar-o-seu",
+        "fonte": "TabNews",
+        "data": "2026-11-30T21:10:39+00:00"
+      },
+      {
+        "titulo": "Now It Can Be Told",
+        "link": "https://scottaaronson.blog/?p=10405",
+        "fonte": "Lobsters",
+        "data": "2026-11-30T20:51:01+00:00"
+      },
+      {
+        "titulo": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-11-30T19:15:22+00:00"
+      },
+      {
+        "titulo": "Pitch: Criei o Cubebot: uma plataforma self-hosted para agentes de IA que vivem no seu servidor",
+        "link": "https://www.tabnews.com.br/VictorBona/criei-o-cubebot-uma-plataforma-self-hosted-para-agentes-de-ia-que-vivem-no-seu-servidor",
+        "fonte": "TabNews",
+        "data": "2026-11-30T19:15:15+00:00"
+      },
+      {
+        "titulo": "An Introduction to Probabilistic Programming (2021)",
+        "link": "https://arxiv.org/abs/1809.10756",
+        "fonte": "Lobsters",
+        "data": "2026-11-30T18:47:51+00:00"
+      },
+      {
+        "titulo": "Pitch: Fiz um cartório que zoa o seu GitHub (e ele me reprovou)",
+        "link": "https://www.tabnews.com.br/lucaspdp/fiz-um-cartorio-que-zoa-o-seu-github-e-ele-me-reprovou",
+        "fonte": "TabNews",
+        "data": "2026-11-30T18:44:37+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 1: INSERT ON CONFLICT DO SELECT",
+        "link": "https://postgr.es/p/9EP",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T18:54:04+00:00"
+      },
+      {
+        "titulo": "Chris Travers: PostgreSQL’s Best Kept Secret: COPY",
+        "link": "https://postgr.es/p/9EK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T13:09:57+00:00"
+      },
+      {
+        "titulo": "Jeremy Schneider: Introducing CNPG Extensions Catalog",
+        "link": "https://postgr.es/p/9EL",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T13:05:00+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: server_encoding",
+        "link": "https://postgr.es/p/9EI",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T02:00:00+00:00"
+      },
+      {
+        "titulo": "Frederic Delacourt: PGConf.eu 2026 - Valencia, Frédéric's feedback",
+        "link": "https://postgr.es/p/9EM",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T00:00:00+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: Peer authentication failed for user \"postgres\": fixes",
+        "link": "https://postgr.es/p/9EH",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-29T22:30:11+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: serializable_buffers",
+        "link": "https://postgr.es/p/9EE",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-29T02:00:00+00:00"
+      },
+      {
+        "titulo": "Hollis Varden: Upserts, partitions, triggers and string matching on PostgreSQL 18",
+        "link": "https://postgr.es/p/9EF",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-29T00:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+        "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+        "fonte": "Latent Space",
+        "data": "2026-11-30T18:51:36+00:00"
+      },
+      {
+        "titulo": "How Canva Competes in the AI Era: Models, Evals & MCP",
+        "link": "https://latent.space/p/canva/",
+        "fonte": "Latent Space",
+        "data": "2026-11-30T15:00:00+00:00"
+      },
+      {
+        "titulo": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+        "link": "https://tldr.tech/ai/2026-11-30",
+        "fonte": "TLDR AI",
+        "data": "2026-11-30T00:00:00+00:00"
+      },
+      {
+        "titulo": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "fonte": "Simon Willison",
+        "data": "2026-11-29T23:58:09+00:00"
+      },
+      {
+        "titulo": "sqlite-utils 4.2.2",
+        "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "fonte": "Simon Willison",
+        "data": "2026-11-29T22:28:22+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Just pick the smarter model",
+        "link": "https://seangoedecke.com/just-pick-the-smarter-model/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-11-29T00:00:00+00:00"
+      }
+    ]
+  }
+}
