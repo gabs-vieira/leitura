@@ -1,0 +1,178 @@
+{
+  "deep": {
+    "data": "2026-12-02",
+    "titulo": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+    "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo , a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of…",
+    "minutos": 24,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "DDD-3.5.0 - Debugger GUI released",
+        "link": "https://sourceware.org/pipermail/gdb/2026-December/052392.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-02T06:17:15+00:00"
+      },
+      {
+        "titulo": "LuaRocks atrás de um proxy: por que HTTPS_PROXY em maiúsculas é ignorado, o papel do no_proxy e o wget como downloader",
+        "link": "https://www.tabnews.com.br/leolinflaship/luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader",
+        "fonte": "TabNews",
+        "data": "2026-12-02T05:30:44+00:00"
+      },
+      {
+        "titulo": "Shokado GPU Compiler Infrastructure",
+        "link": "https://shokado.org/",
+        "fonte": "Lobsters",
+        "data": "2026-12-02T05:03:47+00:00"
+      },
+      {
+        "titulo": "Engine44 novo upgrade",
+        "link": "https://www.tabnews.com.br/Engine44Studio44/engine44-novo-upgrade",
+        "fonte": "TabNews",
+        "data": "2026-12-02T04:22:41+00:00"
+      },
+      {
+        "titulo": "Construí o Engine44: um estudio de builds com IA",
+        "link": "https://www.tabnews.com.br/Engine44Studio44/construi-o-engine44-um-estudio-de-builds-com-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-02T03:48:13+00:00"
+      },
+      {
+        "titulo": "A lista que a gente nunca terminava no grupo",
+        "link": "https://www.tabnews.com.br/ritanovaes/a-lista-que-a-gente-nunca-terminava-no-grupo",
+        "fonte": "TabNews",
+        "data": "2026-12-02T03:23:11+00:00"
+      },
+      {
+        "titulo": "Hare 0.26.3 released",
+        "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+        "fonte": "Lobsters",
+        "data": "2026-12-02T03:05:05+00:00"
+      },
+      {
+        "titulo": "O que 20 nomes .com mostraram sobre expired, deleted e dropped",
+        "link": "https://www.tabnews.com.br/karmadomains/o-que-20-nomes-com-mostraram-sobre-expired-deleted-e-dropped",
+        "fonte": "TabNews",
+        "data": "2026-12-02T02:20:50+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 2 – walkthrough for DBAs",
+        "link": "https://postgr.es/p/9Fb",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T06:03:33+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: session_preload_libraries",
+        "link": "https://postgr.es/p/9Fa",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T02:00:00+00:00"
+      },
+      {
+        "titulo": "Umair Shahid: How a 40 TB PostgreSQL Cutover Took One Night",
+        "link": "https://postgr.es/p/9EY",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-01T16:06:10+00:00"
+      },
+      {
+        "titulo": "Dimitri Fontaine: What Changes for SQL in PostgreSQL 19",
+        "link": "https://postgr.es/p/9EV",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-01T14:23:49+00:00"
+      },
+      {
+        "titulo": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 1",
+        "link": "https://postgr.es/p/9EU",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-01T08:02:15+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: server_version and server_version_num",
+        "link": "https://postgr.es/p/9ER",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-01T02:00:00+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 1: INSERT ON CONFLICT DO SELECT",
+        "link": "https://postgr.es/p/9EP",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T18:54:04+00:00"
+      },
+      {
+        "titulo": "Chris Travers: PostgreSQL’s Best Kept Secret: COPY",
+        "link": "https://postgr.es/p/9EK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-11-30T13:09:57+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+        "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T23:59:01+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a46",
+        "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T23:08:10+00:00"
+      },
+      {
+        "titulo": "ty 1.0",
+        "link": "https://simonwillison.net/2026/Dec/1/ty/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T21:53:09+00:00"
+      },
+      {
+        "titulo": "AT Protocol: The Spaces Public Beta is Now Live",
+        "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T20:48:54+00:00"
+      },
+      {
+        "titulo": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+        "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+        "fonte": "Latent Space",
+        "data": "2026-12-01T20:18:12+00:00"
+      },
+      {
+        "titulo": "Quoting Josh Dunsterville",
+        "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T16:10:18+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a45",
+        "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T00:04:32+00:00"
+      },
+      {
+        "titulo": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+        "link": "https://tldr.tech/ai/2026-12-01",
+        "fonte": "TLDR AI",
+        "data": "2026-12-01T00:00:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Inside Ramp's AI Transformation",
+        "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-01T16:17:11+00:00"
+      },
+      {
+        "titulo": "You have to be disagreeable to use AI well",
+        "link": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-01T00:00:00+00:00"
+      }
+    ]
+  }
+}
