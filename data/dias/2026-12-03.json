@@ -1,0 +1,186 @@
+{
+  "deep": {
+    "data": "2026-12-03",
+    "titulo": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+    "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were…",
+    "minutos": 33,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "NixOS 26.11 released",
+        "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "fonte": "Lobsters",
+        "data": "2026-12-03T10:40:52+00:00"
+      },
+      {
+        "titulo": "Um cuidado ao reproduzir operações em um app Flutter offline",
+        "link": "https://www.tabnews.com.br/sipfern/um-cuidado-ao-reproduzir-operacoes-em-um-app-flutter-offline",
+        "fonte": "TabNews",
+        "data": "2026-12-03T09:53:04+00:00"
+      },
+      {
+        "titulo": "Testei três jeitos de usar IA no Bitrix24: chat, automação e Vibe Code",
+        "link": "https://www.tabnews.com.br/juliano82/testei-tres-jeitos-de-usar-ia-no-bitrix24-chat-automacao-e-vibe-code",
+        "fonte": "TabNews",
+        "data": "2026-12-03T09:45:44+00:00"
+      },
+      {
+        "titulo": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+        "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-03T09:00:00+00:00"
+      },
+      {
+        "titulo": "Pitch: Kaeso, um gateway de IA open source e self-hosted escrito em Rust (MIT)",
+        "link": "https://www.tabnews.com.br/kaesoapp/pitch-kaeso-um-gateway-de-ia-open-source-e-self-hosted-escrito-em-rust-mit",
+        "fonte": "TabNews",
+        "data": "2026-12-03T07:53:00+00:00"
+      },
+      {
+        "titulo": "Theseus: an Experiment in Operating System Structure and State Management (2020)",
+        "link": "https://files.usenix.org/s3fs-public/cdn/osdi20-boos.pdf",
+        "fonte": "Lobsters",
+        "data": "2026-12-03T05:56:33+00:00"
+      },
+      {
+        "titulo": "Proof-Oriented Programming in Verus vs. Lean",
+        "link": "https://willcrichton.net/notes/verus-lean-bitset/",
+        "fonte": "Lobsters",
+        "data": "2026-12-03T05:08:23+00:00"
+      },
+      {
+        "titulo": "Joint statement on transition to post-quantum cryptography",
+        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-12-03T03:58:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 3 – numbers, tuning and bugs",
+        "link": "https://postgr.es/p/9Fm",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-03T09:19:57+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL",
+        "link": "https://postgr.es/p/9Fj",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-03T05:17:01+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: session_replication_role",
+        "link": "https://postgr.es/p/9Fi",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-03T02:00:00+00:00"
+      },
+      {
+        "titulo": "Roxana-Maria Haidiner: PostgreSQL 19 REPACK (CONCURRENTLY): Does It Block Writes?",
+        "link": "https://postgr.es/p/9Fh",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T21:45:32+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add support for INSERT … ON CONFLICT DO SELECT.",
+        "link": "https://postgr.es/p/9Ff",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T19:03:43+00:00"
+      },
+      {
+        "titulo": "semab tariq: A Routine OS Patch Quietly Broke Our Production Backups",
+        "link": "https://postgr.es/p/9Fe",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T15:53:43+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Toggle logical decoding dynamically based on logical slot presence.",
+        "link": "https://postgr.es/p/9Fd",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T10:41:51+00:00"
+      },
+      {
+        "titulo": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 2 – walkthrough for DBAs",
+        "link": "https://postgr.es/p/9Fb",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-02T06:03:33+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Matthew Prince",
+        "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-03T05:06:41+00:00"
+      },
+      {
+        "titulo": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+        "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+        "fonte": "Latent Space",
+        "data": "2026-12-03T02:15:24+00:00"
+      },
+      {
+        "titulo": "Datasette Charts: Datasette Advent Day 2",
+        "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-02T23:59:03+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a47",
+        "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-02T20:09:05+00:00"
+      },
+      {
+        "titulo": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+        "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "fonte": "Latent Space",
+        "data": "2026-12-02T00:02:51+00:00"
+      },
+      {
+        "titulo": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+        "link": "https://tldr.tech/ai/2026-12-02",
+        "fonte": "TLDR AI",
+        "data": "2026-12-02T00:00:00+00:00"
+      },
+      {
+        "titulo": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+        "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T23:59:01+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a46",
+        "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-01T23:08:10+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "How Ramp builds with AI",
+        "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-02T16:56:36+00:00"
+      },
+      {
+        "titulo": "Inside Ramp's AI Transformation",
+        "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-01T16:17:11+00:00"
+      }
+    ],
+    "Ciência da Computação": [
+      {
+        "titulo": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+        "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+        "fonte": "Quanta (CS)",
+        "data": "2026-12-02T14:55:39+00:00"
+      }
+    ]
+  }
+}
