@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-04",
+    "titulo": "AI mathematics does not rely on brute force",
+    "link": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "There is a common view that AI “creativity” relies on brute force 1 : generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might explain the recent flood of…",
+    "minutos": 4,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  {
     "data": "2026-12-03",
     "titulo": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
     "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
