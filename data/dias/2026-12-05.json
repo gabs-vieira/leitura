@@ -1,0 +1,172 @@
+{
+  "deep": {
+    "data": "2026-12-05",
+    "titulo": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "fonte": "ByteByteGo",
+    "tema": "Backend",
+    "resumo": "The all-in-one intelligent cloud (Sponsored) Y our app, live in seconds, for free. Railway’s push-button compute, storage, and networking is available immediately upon sign-up. Humans and agents alike operate on one…",
+    "minutos": 5,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Capitulation Address: Realise Software for Social Need",
+        "link": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-05T17:09:10+00:00"
+      },
+      {
+        "titulo": "Testei Laravel em PHP, Rust e Go",
+        "link": "https://www.tabnews.com.br/beerandcode/testei-laravel-em-php-rust-e-go",
+        "fonte": "TabNews",
+        "data": "2026-12-05T16:41:38+00:00"
+      },
+      {
+        "titulo": "Eu estou sendo PERSEGUIDO e a moderação do TabNews não faz nada!",
+        "link": "https://www.tabnews.com.br/Silva97/eu-estou-sendo-perseguido-e-a-moderacao-do-tabnews-nao-faz-nada",
+        "fonte": "TabNews",
+        "data": "2026-12-05T16:20:54+00:00"
+      },
+      {
+        "titulo": "A VM grátis do GCP cobra mesmo assim: USD 3,65 por mês de IPv4, USD 3,00 de disco Balanced e a região errada",
+        "link": "https://www.tabnews.com.br/gonzalogjuka/a-vm-gratis-do-gcp-cobra-mesmo-assim-usd-3-65-por-mes-de-ipv4-usd-3-00-de-disco-balanced-e-a-regiao-errada",
+        "fonte": "TabNews",
+        "data": "2026-12-05T16:06:44+00:00"
+      },
+      {
+        "titulo": "Assembly x86 (32 bits / NASM): Linkedição estática e ajustes finais dos módulos (call/ret)",
+        "link": "https://www.tabnews.com.br/lcmoura/assembly-x86-32-bits-nasm-linkedicao-estatica-e-ajustes-finais-dos-modulos-call-ret",
+        "fonte": "TabNews",
+        "data": "2026-12-05T15:56:23+00:00"
+      },
+      {
+        "titulo": "Da linguagem natural à regras bem definidas",
+        "link": "https://www.tabnews.com.br/Silva97/da-linguagem-natural-a-regras-bem-definidas",
+        "fonte": "TabNews",
+        "data": "2026-12-05T14:58:45+00:00"
+      },
+      {
+        "titulo": "Fragments: December 5",
+        "link": "https://martinfowler.com/fragments/2026-12-05.html",
+        "fonte": "Martin Fowler",
+        "data": "2026-12-05T14:40:00+00:00"
+      },
+      {
+        "titulo": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "fonte": "Lobsters",
+        "data": "2026-12-05T13:59:52+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Frank Glück: Enable HugePages for PostgreSQL: A Practical Guide",
+        "link": "https://postgr.es/p/9FK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-05T07:00:00+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: shared_buffers, Part 2 (with shared_memory_size, shared_memory_size_in_huge_pages and shared_memory_type)",
+        "link": "https://postgr.es/p/9FJ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-05T02:00:00+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 3: IGNORE NULLS in Window Functions",
+        "link": "https://postgr.es/p/9FE",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T13:03:35+00:00"
+      },
+      {
+        "titulo": "Robert Haas: Hacking Workshop for January 2027",
+        "link": "https://postgr.es/p/9FD",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T12:15:04+00:00"
+      },
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 47",
+        "link": "https://postgr.es/p/9FC",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T07:54:46+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: shared_buffers, Part 1",
+        "link": "https://postgr.es/p/9Fv",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T02:00:00+00:00"
+      },
+      {
+        "titulo": "Kiran Sabne: AWS RDS Proxy Session Pinning: How SET, Prepared Statements, and Advisory Locks Reduce Connection Reuse",
+        "link": "https://postgr.es/p/9FH",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T00:00:00+00:00"
+      },
+      {
+        "titulo": "Anne-Laure Michel: Capitole du Libre 2026: how to enjoy an event while caring for a booth?",
+        "link": "https://postgr.es/p/9FI",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-04T00:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Lawrence Lessig",
+        "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T06:14:18+00:00"
+      },
+      {
+        "titulo": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "fonte": "Latent Space",
+        "data": "2026-12-05T02:53:58+00:00"
+      },
+      {
+        "titulo": "Talk Python: Hello Python 3.15, now we can use 3.11",
+        "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-04T23:54:46+00:00"
+      },
+      {
+        "titulo": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+        "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-04T23:34:10+00:00"
+      },
+      {
+        "titulo": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+        "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "fonte": "Latent Space",
+        "data": "2026-12-04T19:48:56+00:00"
+      },
+      {
+        "titulo": "November sponsors-only newsletter",
+        "link": "https://simonwillison.net/2026/Dec/4/november/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-04T18:48:52+00:00"
+      },
+      {
+        "titulo": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "fonte": "Latent Space",
+        "data": "2026-12-04T18:24:42+00:00"
+      },
+      {
+        "titulo": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+        "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "fonte": "Latent Space",
+        "data": "2026-12-04T04:47:10+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "AI mathematics does not rely on brute force",
+        "link": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-04T00:00:00+00:00"
+      }
+    ]
+  }
+}

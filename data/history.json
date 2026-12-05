@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-05",
+    "titulo": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "fonte": "ByteByteGo",
+    "tema": "Backend",
+    "resumo": "The all-in-one intelligent cloud (Sponsored) Y our app, live in seconds, for free. Railway’s push-button compute, storage, and networking is available immediately upon sign-up. Humans and agents alike operate on one…",
+    "minutos": 5,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  {
     "data": "2026-12-04",
     "titulo": "AI mathematics does not rely on brute force",
     "link": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
