@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-06",
+    "titulo": "What would Postgres do?",
+    "link": "https://planetscale.com/blog/what-would-postgres-do",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "Our users connect their applications to Neki , sharded Postgres, as if they were connecting to regular Postgres. They have expectations about how Postgres will handle their data and respond to their queries. Getting…",
+    "minutos": 12,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  {
     "data": "2026-12-05",
     "titulo": "EP235: Classic RAG, GraphRAG & Agentic RAG",
     "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",

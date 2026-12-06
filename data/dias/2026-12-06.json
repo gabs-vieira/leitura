@@ -1,0 +1,154 @@
+{
+  "deep": {
+    "data": "2026-12-06",
+    "titulo": "What would Postgres do?",
+    "link": "https://planetscale.com/blog/what-would-postgres-do",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "Our users connect their applications to Neki , sharded Postgres, as if they were connecting to regular Postgres. They have expectations about how Postgres will handle their data and respond to their queries. Getting…",
+    "minutos": 12,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Intel Hyper-Threading bug in multiple Core CPU generations",
+        "link": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-06T16:56:33+00:00"
+      },
+      {
+        "titulo": "Desenvolvendo um ecossistema de computação tensorial heterogênea em C++",
+        "link": "https://www.tabnews.com.br/salles/desenvolvendo-um-ecossistema-de-computacao-tensorial-heterogenea-em-c",
+        "fonte": "TabNews",
+        "data": "2026-12-06T16:12:52+00:00"
+      },
+      {
+        "titulo": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+        "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-12-06T16:04:41+00:00"
+      },
+      {
+        "titulo": "For random numbers on the GPU, encrypt a counter",
+        "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+        "fonte": "Lobsters",
+        "data": "2026-12-06T15:03:52+00:00"
+      },
+      {
+        "titulo": "Como eu parei de configurar MCP, skills e memória quatro vezes (uma para cada agente)",
+        "link": "https://www.tabnews.com.br/andersonbrdev/como-eu-parei-de-configurar-mcp-skills-e-memoria-quatro-vezes-uma-para-cada-agente",
+        "fonte": "TabNews",
+        "data": "2026-12-06T14:51:36+00:00"
+      },
+      {
+        "titulo": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+        "link": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+        "fonte": "Lobsters",
+        "data": "2026-12-06T14:27:51+00:00"
+      },
+      {
+        "titulo": "Pitch: Preço FIPE — a Tabela FIPE em API aberta e o que aprendi servindo 11 mil páginas na borda",
+        "link": "https://www.tabnews.com.br/0xxdiego/pitch-preco-fipe-a-tabela-fipe-em-api-aberta-e-o-que-aprendi-servindo-11-mil-paginas-na-borda",
+        "fonte": "TabNews",
+        "data": "2026-12-06T13:49:00+00:00"
+      },
+      {
+        "titulo": "LLM UI Smells and How to Avoid Them",
+        "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-12-06T13:36:11+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Approaching security as risks accelerate.",
+        "link": "https://lethain.com/security-strategy/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-06T13:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Radim Marek: One Postgres branch after another",
+        "link": "https://postgr.es/p/9FM",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-06T09:45:30+00:00"
+      },
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part I: The Replay Engine of Shared-Storage Databases, and One Year of Optimizations on Top",
+        "link": "https://postgr.es/p/9G5",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-06T06:00:00+00:00"
+      },
+      {
+        "titulo": "Sajish Krishnan: I killed the primary 30 times. Patroni at defaults lost acknowledged writes twice.",
+        "link": "https://postgr.es/p/9G6",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-06T00:00:00+00:00"
+      },
+      {
+        "titulo": "Frank Glück: Enable HugePages for PostgreSQL: A Practical Guide",
+        "link": "https://postgr.es/p/9FK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-05T07:00:00+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: shared_buffers, Part 2 (with shared_memory_size, shared_memory_size_in_huge_pages and shared_memory_type)",
+        "link": "https://postgr.es/p/9FJ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-05T02:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "fonte": "Latent Space",
+        "data": "2026-12-06T05:37:01+00:00"
+      },
+      {
+        "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T23:57:34+00:00"
+      },
+      {
+        "titulo": "datasette-llm 0.2a0",
+        "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T23:12:52+00:00"
+      },
+      {
+        "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+        "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T18:13:53+00:00"
+      },
+      {
+        "titulo": "Quoting Lawrence Lessig",
+        "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T06:14:18+00:00"
+      },
+      {
+        "titulo": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "fonte": "Latent Space",
+        "data": "2026-12-05T02:53:58+00:00"
+      },
+      {
+        "titulo": "Talk Python: Hello Python 3.15, now we can use 3.11",
+        "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-04T23:54:46+00:00"
+      },
+      {
+        "titulo": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+        "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-04T23:34:10+00:00"
+      }
+    ]
+  }
+}
