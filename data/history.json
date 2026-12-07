@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-07",
+    "titulo": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "fonte": "Quanta (CS)",
+    "tema": "Ciência da Computação",
+    "resumo": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions. The Book of Genesis describes one of the earliest uses of a “fair division” algorithm: the “I cut, you choose” method that…",
+    "minutos": null,
+    "pergunta": "Explique a ideia central em 3 frases, como se fosse pra um colega júnior."
+  },
+  {
     "data": "2026-12-06",
     "titulo": "What would Postgres do?",
     "link": "https://planetscale.com/blog/what-would-postgres-do",

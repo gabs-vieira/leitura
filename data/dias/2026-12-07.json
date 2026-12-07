@@ -1,0 +1,178 @@
+{
+  "deep": {
+    "data": "2026-12-07",
+    "titulo": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "fonte": "Quanta (CS)",
+    "tema": "Ciência da Computação",
+    "resumo": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions. The Book of Genesis describes one of the earliest uses of a “fair division” algorithm: the “I cut, you choose” method that…",
+    "minutos": null,
+    "pergunta": "Explique a ideia central em 3 frases, como se fosse pra um colega júnior."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+        "link": "https://agus.red/writeups/tcp-port-hijack/",
+        "fonte": "Lobsters",
+        "data": "2026-12-07T22:03:33+00:00"
+      },
+      {
+        "titulo": "Pitch: Backlog Dev #1: Interlinear, um conversor de PDF/EPUB com tradução por IA que agora é open source",
+        "link": "https://www.tabnews.com.br/LucasAzevedoCosta/backlog-dev-1-interlinear-um-conversor-de-pdf-epub-com-traducao-por-ia-que-agora-e-open-source",
+        "fonte": "TabNews",
+        "data": "2026-12-07T22:00:26+00:00"
+      },
+      {
+        "titulo": "Pitch: TocaTexto — converte PDF e DOCX em audiobooks MP3 definitivos (sem assinatura)",
+        "link": "https://www.tabnews.com.br/PhWatcher/tocatexto-converte-pdf-e-docx-em-audiobooks-mp3-definitivos-sem-assinatura",
+        "fonte": "TabNews",
+        "data": "2026-12-07T21:42:16+00:00"
+      },
+      {
+        "titulo": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+        "link": "https://arxiv.org/abs/2612.07426",
+        "fonte": "Lobsters",
+        "data": "2026-12-07T21:41:47+00:00"
+      },
+      {
+        "titulo": "Pitch: Construí uma engine de pagamentos para SaaS e descobri que fazer fallback entre gateways não é tão simples",
+        "link": "https://www.tabnews.com.br/luanrodriguesdev/construi-uma-engine-de-pagamentos-para-saas-e-descobri-que-fazer-fallback-entre-gateways-nao-e-tao-simples",
+        "fonte": "TabNews",
+        "data": "2026-12-07T20:59:18+00:00"
+      },
+      {
+        "titulo": "How to Stop Generic Type Explosion in Rust",
+        "link": "https://edvong.com/stop-generic-type-explosion/",
+        "fonte": "Lobsters",
+        "data": "2026-12-07T20:28:11+00:00"
+      },
+      {
+        "titulo": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+        "link": "https://kerkour.com/rust-fast-cryptography",
+        "fonte": "Lobsters",
+        "data": "2026-12-07T20:22:45+00:00"
+      },
+      {
+        "titulo": "Fiz um PWA que lê o recibo do restaurante no próprio celular e confere se a soma bate — o que aprendi com OCR de papel amassado",
+        "link": "https://www.tabnews.com.br/magasine/fiz-um-pwa-que-le-o-recibo-do-restaurante-no-proprio-celular-e-confere-se-a-soma-bate-o-que-aprendi-com-ocr-de-papel-amassado",
+        "fonte": "TabNews",
+        "data": "2026-12-07T20:21:36+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "A web app for running live transcription through Cohere Transcribe 2",
+        "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-07T21:46:56+00:00"
+      },
+      {
+        "titulo": "LLM UI Smells & How to Avoid Them",
+        "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-07T05:33:18+00:00"
+      },
+      {
+        "titulo": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+        "link": "https://tldr.tech/ai/2026-12-07",
+        "fonte": "TLDR AI",
+        "data": "2026-12-07T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Case for AI Systems Engineering",
+        "link": "https://latent.space/p/aisys/",
+        "fonte": "Latent Space",
+        "data": "2026-12-06T21:52:58+00:00"
+      },
+      {
+        "titulo": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-06T21:40:29+00:00"
+      },
+      {
+        "titulo": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "fonte": "Latent Space",
+        "data": "2026-12-06T05:37:01+00:00"
+      },
+      {
+        "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+        "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T23:57:34+00:00"
+      },
+      {
+        "titulo": "datasette-llm 0.2a0",
+        "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-05T23:12:52+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Ming Ying: Making Text Search 8x Faster Under Concurrent Writes",
+        "link": "https://postgr.es/p/9Gh",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T20:00:00+00:00"
+      },
+      {
+        "titulo": "Aleksei Aleinikov: AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres & SQLite FTS5",
+        "link": "https://postgr.es/p/9Gf",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T14:00:00+00:00"
+      },
+      {
+        "titulo": "Frank Glück: PostgreSQL Maintenance: VACUUM, REINDEX and CLUSTER",
+        "link": "https://postgr.es/p/9Gd",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T07:00:00+00:00"
+      },
+      {
+        "titulo": "Richard Yen: Postgres 19: RIP VACUUM FULL, Long Live REPACK (CONCURRENTLY)",
+        "link": "https://postgr.es/p/9Gg",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T06:00:00+00:00"
+      },
+      {
+        "titulo": "Nikolay Samokhvalov: Postgres 19 REPACK (CONCURRENTLY): benchmarks against pg_repack and pg_squeeze",
+        "link": "https://postgr.es/p/9Gc",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T05:30:28+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 4: JSON for App Developers",
+        "link": "https://postgr.es/p/9Ga",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T02:30:00+00:00"
+      },
+      {
+        "titulo": "TLA+'s sudden rise to stardom",
+        "link": "https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html",
+        "fonte": "Murat Demirbas (Metadata)",
+        "data": "2026-12-07T01:44:42+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: HikariCP: Connection is not available, request timed out",
+        "link": "https://postgr.es/p/9G9",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-06T22:15:10+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Relentless positivity in big tech companies",
+        "link": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-07T00:00:00+00:00"
+      },
+      {
+        "titulo": "Approaching security as risks accelerate.",
+        "link": "https://lethain.com/security-strategy/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-06T13:00:00+00:00"
+      }
+    ]
+  }
+}
