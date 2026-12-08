@@ -1,0 +1,178 @@
+{
+  "deep": {
+    "data": "2026-12-08",
+    "titulo": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "link": "https://latent.space/p/time-travel/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is…",
+    "minutos": 5,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+        "link": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-08T20:49:00+00:00"
+      },
+      {
+        "titulo": "Pitch: Criei sozinho a MYF (Make Your Future) - \"Duolingo do Empreendedorismo\" e preciso de apenas dois beta testers para validar meu MVP",
+        "link": "https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp",
+        "fonte": "TabNews",
+        "data": "2026-12-08T20:48:59+00:00"
+      },
+      {
+        "titulo": "Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema",
+        "link": "https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema",
+        "fonte": "TabNews",
+        "data": "2026-12-08T20:45:17+00:00"
+      },
+      {
+        "titulo": "Who compiled the compiler? Verifying the OCaml bootstrap",
+        "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+        "fonte": "Lobsters",
+        "data": "2026-12-08T20:27:03+00:00"
+      },
+      {
+        "titulo": "Pitch: Criei o SafeHub: uma central open-source de manutenção para Windows focada em técnicos de TI",
+        "link": "https://www.tabnews.com.br/GabrielMs556/riei-o-safehub-uma-central-open-source-de-manutencao-para-windows-focada-em-tecnicos-de-ti",
+        "fonte": "TabNews",
+        "data": "2026-12-08T20:14:20+00:00"
+      },
+      {
+        "titulo": "IA vai substituir toda a minha equipe!!!!",
+        "link": "https://www.tabnews.com.br/paulomoraes/ia-vai-substituir-toda-a-minha-equipe",
+        "fonte": "TabNews",
+        "data": "2026-12-08T19:39:03+00:00"
+      },
+      {
+        "titulo": "Kubernetes foi atacado: como recuperar o cluster sem reintroduzir o invasor",
+        "link": "https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor",
+        "fonte": "TabNews",
+        "data": "2026-12-08T19:15:52+00:00"
+      },
+      {
+        "titulo": "Pitch: MerryGo — editor minimalista no navegador para montar carrosséis de Instagram e LinkedIn, preciso de uma opinião",
+        "link": "https://www.tabnews.com.br/mackemg/pitch-merrygo-editor-minimalista-no-navegador-para-montar-carrosseis-de-instagram-e-linkedin-preciso-de-uma-opiniao",
+        "fonte": "TabNews",
+        "data": "2026-12-08T19:14:56+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Anthropic",
+        "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-08T19:17:25+00:00"
+      },
+      {
+        "titulo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "link": "https://latent.space/p/apify/",
+        "fonte": "Latent Space",
+        "data": "2026-12-08T16:00:00+00:00"
+      },
+      {
+        "titulo": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+        "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+        "fonte": "Latent Space",
+        "data": "2026-12-08T04:26:52+00:00"
+      },
+      {
+        "titulo": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
+        "link": "https://tldr.tech/ai/2026-12-08",
+        "fonte": "TLDR AI",
+        "data": "2026-12-08T00:00:00+00:00"
+      },
+      {
+        "titulo": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "link": "https://simonwillison.net/2026/Dec/7/llm/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-07T23:57:32+00:00"
+      },
+      {
+        "titulo": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+        "link": "https://latent.space/p/multiply/",
+        "fonte": "Latent Space",
+        "data": "2026-12-07T22:44:03+00:00"
+      },
+      {
+        "titulo": "A web app for running live transcription through Cohere Transcribe 2",
+        "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-07T21:46:56+00:00"
+      },
+      {
+        "titulo": "datasette-llm 0.3a0",
+        "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-07T07:03:41+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "What’s a “software factory” anyway?",
+        "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-08T16:59:28+00:00"
+      },
+      {
+        "titulo": "Relentless positivity in big tech companies",
+        "link": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-07T00:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Aleksei Aleinikov: DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena & PostgreSQL 19: 20M-Row Live Benchmark & FinOps Reality",
+        "link": "https://postgr.es/p/9Gn",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T14:30:00+00:00"
+      },
+      {
+        "titulo": "Phillip Merrick: pgEdge ColdFront Unites AI, Analytical and Transactional Workloads With One Single Postgres Interface",
+        "link": "https://postgr.es/p/9Gm",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T09:14:31+00:00"
+      },
+      {
+        "titulo": "Laurenz Albe: Tuning n_distinct to guide the query planner",
+        "link": "https://postgr.es/p/9Gl",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T04:00:27+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 5: COPY for Developers",
+        "link": "https://postgr.es/p/9Gj",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T03:00:00+00:00"
+      },
+      {
+        "titulo": "Christophe Pettus: All Your GUCs in a Row: the ssl parameters",
+        "link": "https://postgr.es/p/9Gi",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T02:00:00+00:00"
+      },
+      {
+        "titulo": "Scott Mead: Plan, don't guess: Build a Postgres connection strategy",
+        "link": "https://postgr.es/p/9Gp",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-08T00:00:00+00:00"
+      },
+      {
+        "titulo": "Ming Ying: Making Text Search 8x Faster Under Concurrent Writes",
+        "link": "https://postgr.es/p/9Gh",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T20:00:00+00:00"
+      },
+      {
+        "titulo": "Nikolay Samokhvalov: pg_ash 2.0: Active Session History in pure SQL, built for humans and AI agents",
+        "link": "https://postgr.es/p/9Gk",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-07T15:00:00+00:00"
+      }
+    ]
+  }
+}

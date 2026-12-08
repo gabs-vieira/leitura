@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-08",
+    "titulo": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "link": "https://latent.space/p/time-travel/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is…",
+    "minutos": 5,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  {
     "data": "2026-12-07",
     "titulo": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
     "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
