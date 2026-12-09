@@ -1,0 +1,184 @@
+{
+  "deep": {
+    "data": "2026-12-09",
+    "titulo": "Building a bare-metal cloud provider with 48 people: Railway",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "fonte": "The Pragmatic Engineer",
+    "tema": "Carreira",
+    "resumo": "Listen and watch now on YouTube , Apple , and Spotify . See the episode transcript at the top of this page, and timestamps for the episode at the bottom. Brought to You by • turbopuffer – companies like Anthropic,…",
+    "minutos": 9,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Seu app do Lovable mostrou alertas de segurança? O que os mais comuns querem dizer e um teste de 2 minutos sem login",
+        "link": "https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login",
+        "fonte": "TabNews",
+        "data": "2026-12-09T22:21:08+00:00"
+      },
+      {
+        "titulo": "Why UUIDs won't protect your secrets",
+        "link": "https://alexsci.com/blog/uuids-and-idor/",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T22:17:42+00:00"
+      },
+      {
+        "titulo": "What type of UUID should I use? (2025)",
+        "link": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T22:11:29+00:00"
+      },
+      {
+        "titulo": "Lobsters NYC Meetup on the 11th of December",
+        "link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T20:59:55+00:00"
+      },
+      {
+        "titulo": "Um timeout não quer dizer que o pagamento falhou: como o PayWallet evita transferências duplicadas",
+        "link": "https://www.tabnews.com.br/dedezza1D/um-timeout-nao-quer-dizer-que-o-pagamento-falhou-como-o-paywallet-evita-transferencias-duplicadas",
+        "fonte": "TabNews",
+        "data": "2026-12-09T20:54:28+00:00"
+      },
+      {
+        "titulo": "Building a home wifi router",
+        "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T20:51:04+00:00"
+      },
+      {
+        "titulo": "Et tu .NET?",
+        "link": "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T20:45:37+00:00"
+      },
+      {
+        "titulo": "Welcome to the all new Bluefin",
+        "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+        "fonte": "Lobsters",
+        "data": "2026-12-09T20:44:26+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Elizabeth Garrett Christensen: Postgres 19: JIT Defaults Are Flip-Flopping",
+        "link": "https://postgr.es/p/9GW",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T21:17:00+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.",
+        "link": "https://postgr.es/p/9GG",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T20:57:54+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.",
+        "link": "https://postgr.es/p/9GF",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T20:01:49+00:00"
+      },
+      {
+        "titulo": "Best of metadata in 2026",
+        "link": "https://muratbuffalo.blogspot.com/2026/12/best-of-metadata-in-2026.html",
+        "fonte": "Murat Demirbas (Metadata)",
+        "data": "2026-12-09T16:28:18+00:00"
+      },
+      {
+        "titulo": "Hollis Varden: Skip scan, virtual columns, NULL lookups and WAL compression on PostgreSQL 18",
+        "link": "https://postgr.es/p/9Gx",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T15:15:19+00:00"
+      },
+      {
+        "titulo": "Frank Glück: PostgreSQL Performance Settings: A Reference",
+        "link": "https://postgr.es/p/9Gv",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T07:00:00+00:00"
+      },
+      {
+        "titulo": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 6: Small Functions, Big Wins",
+        "link": "https://postgr.es/p/9Gu",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-09T02:00:00+00:00"
+      },
+      {
+        "titulo": "What's the rush? Postgres 19.0 at PlanetScale",
+        "link": "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale",
+        "fonte": "PlanetScale",
+        "data": "2026-12-09T00:00:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Separate Idea Generation from Evaluation",
+        "link": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-09T16:37:01+00:00"
+      },
+      {
+        "titulo": "What’s a “software factory” anyway?",
+        "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-08T16:59:28+00:00"
+      },
+      {
+        "titulo": "Human Need: Flow",
+        "link": "https://newsletter.kentbeck.com/p/human-need-flow",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-08T14:02:14+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] Nano Banana 3: Editability is All You Need",
+        "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "fonte": "Latent Space",
+        "data": "2026-12-09T12:07:44+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a48",
+        "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-09T05:52:48+00:00"
+      },
+      {
+        "titulo": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+        "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-09T04:01:29+00:00"
+      },
+      {
+        "titulo": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+        "link": "https://tldr.tech/ai/2026-12-09",
+        "fonte": "TLDR AI",
+        "data": "2026-12-09T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Datasette JSON API (Datasette Advent Day 8)",
+        "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-08T23:58:28+00:00"
+      },
+      {
+        "titulo": "Earshot: speech to text that stays on your device",
+        "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-08T22:38:00+00:00"
+      },
+      {
+        "titulo": "Quoting Anthropic",
+        "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-08T19:17:25+00:00"
+      },
+      {
+        "titulo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "link": "https://latent.space/p/apify/",
+        "fonte": "Latent Space",
+        "data": "2026-12-08T16:00:00+00:00"
+      }
+    ]
+  }
+}
