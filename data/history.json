@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-10",
+    "titulo": "Reescrevi meu Frank Mega, de Rails pra Rust/Topcoat",
+    "link": "https://www.akitaonrails.com/2026/12/10/reescrevi-meu-frank-mega-de-rails-pra-rust-topcoat/",
+    "fonte": "AkitaOnRails",
+    "tema": "Backend",
+    "resumo": "Em fevereiro eu contei como fiz o FrankMega , um clone simplificado do Mega pro meu home server. A ideia é simples: subo um arquivo, ganho um link com prazo de validade e contador de downloads, mando pra família ou pros…",
+    "minutos": 9,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  {
     "data": "2026-12-09",
     "titulo": "Building a bare-metal cloud provider with 48 people: Railway",
     "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",

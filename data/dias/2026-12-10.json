@@ -1,0 +1,184 @@
+{
+  "deep": {
+    "data": "2026-12-10",
+    "titulo": "Reescrevi meu Frank Mega, de Rails pra Rust/Topcoat",
+    "link": "https://www.akitaonrails.com/2026/12/10/reescrevi-meu-frank-mega-de-rails-pra-rust-topcoat/",
+    "fonte": "AkitaOnRails",
+    "tema": "Backend",
+    "resumo": "Em fevereiro eu contei como fiz o FrankMega , um clone simplificado do Mega pro meu home server. A ideia é simples: subo um arquivo, ganho um link com prazo de validade e contador de downloads, mando pra família ou pros…",
+    "minutos": 9,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Formal Methods Theater",
+        "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+        "fonte": "Lobsters",
+        "data": "2026-12-11T01:32:30+00:00"
+      },
+      {
+        "titulo": "Fiz uma contagem regressiva de Ano Novo em que cada recado vira um fogo de artifício e só abre na meia-noite de cada pessoa",
+        "link": "https://www.tabnews.com.br/secretadvent/fiz-uma-contagem-regressiva-de-ano-novo-em-que-cada-recado-vira-um-fogo-de-artificio-e-so-abre-na-meia-noite-de-cada-pessoa",
+        "fonte": "TabNews",
+        "data": "2026-12-11T01:23:33+00:00"
+      },
+      {
+        "titulo": "Space Infinity: um Shoot 'em Up 3D em Voxel com React Three Fiber (sem modelos ou texturas externas)",
+        "link": "https://www.tabnews.com.br/higorsilvarosa/space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas",
+        "fonte": "TabNews",
+        "data": "2026-12-11T01:17:53+00:00"
+      },
+      {
+        "titulo": "Pergunta pra quem recebe pagamento e repassa pra vendedor ou parceiro: como vocês conferem se o dinheiro bate? Planilha, script, não conferem? Quero entender como é na prática",
+        "link": "https://www.tabnews.com.br/Joao4123424/pergunta-pra-quem-recebe-pagamento-e-repassa-pra-vendedor-ou-parceiro-como-voces-conferem-se-o-dinheiro-bate-planilha-script-nao-conferem-quero-entender",
+        "fonte": "TabNews",
+        "data": "2026-12-11T01:11:26+00:00"
+      },
+      {
+        "titulo": "Criptografia pós-quântica: o que muda para Bitcoin, bancos e logins",
+        "link": "https://www.tabnews.com.br/mnzailabs/criptografia-pos-quantica-o-que-muda-para-bitcoin-bancos-e-logins",
+        "fonte": "TabNews",
+        "data": "2026-12-11T00:34:05+00:00"
+      },
+      {
+        "titulo": "[Pitch] Forkut: uma rede social inspirada na internet dos anos 2000, com comunidades, acervo cinematográfico salas de cinema virtuais e experiências colaborativas",
+        "link": "https://www.tabnews.com.br/wendersondiazx/pitch-forkut-uma-rede-social-inspirada-na-internet-dos-anos-2000-com-comunidades-acervo-cinematografico-salas-de-cinema-virtuais-e-experiencias-colabora",
+        "fonte": "TabNews",
+        "data": "2026-12-10T23:24:33+00:00"
+      },
+      {
+        "titulo": "Pitch: Vaqen e o que uma tela única não resolve",
+        "link": "https://www.tabnews.com.br/vinni/pitch-vaqen-e-o-que-uma-tela-unica-nao-resolve",
+        "fonte": "TabNews",
+        "data": "2026-12-10T23:08:03+00:00"
+      },
+      {
+        "titulo": "Dev full stack com trabalho fixo: como vocês montaram uma segunda renda sem largar o emprego?",
+        "link": "https://www.tabnews.com.br/GeffersonSouza/dev-full-stack-com-trabalho-fixo-como-voces-montaram-uma-segunda-renda-sem-largar-o-emprego",
+        "fonte": "TabNews",
+        "data": "2026-12-10T22:55:40+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Software factories should have a low output volume",
+        "link": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-11T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-10T17:36:16+00:00"
+      },
+      {
+        "titulo": "Building a bare-metal cloud provider with 48 people: Railway",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-09T16:27:02+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T23:29:13+00:00"
+      },
+      {
+        "titulo": "sqlite-utils 4.3",
+        "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T23:17:18+00:00"
+      },
+      {
+        "titulo": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "link": "https://latent.space/p/lovable/",
+        "fonte": "Latent Space",
+        "data": "2026-12-10T21:51:50+00:00"
+      },
+      {
+        "titulo": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "link": "https://latent.space/p/decision-models-security/",
+        "fonte": "Latent Space",
+        "data": "2026-12-10T14:00:00+00:00"
+      },
+      {
+        "titulo": "Quoting Claude Model 4",
+        "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T07:35:15+00:00"
+      },
+      {
+        "titulo": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "fonte": "Latent Space",
+        "data": "2026-12-10T04:44:23+00:00"
+      },
+      {
+        "titulo": "PSF Fundraiser campaign for 2026",
+        "link": "https://simonwillison.net/2026/Dec/10/donate/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T01:39:20+00:00"
+      },
+      {
+        "titulo": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+        "link": "https://tldr.tech/ai/2026-12-10",
+        "fonte": "TLDR AI",
+        "data": "2026-12-10T00:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jimmy Angelakos: On the Simple Talk podcast: PostgreSQL careers, community, and cold storage",
+        "link": "https://postgr.es/p/9H8",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T15:36:00+00:00"
+      },
+      {
+        "titulo": "Robert Haas: LLM Bug Finders vs. Human Bug Fixers",
+        "link": "https://postgr.es/p/9H7",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T15:05:01+00:00"
+      },
+      {
+        "titulo": "Dave Page: Post-Quantum Cryptography (PQC) and PostgreSQL: What This Month's Announcements Mean",
+        "link": "https://postgr.es/p/9Ha",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T14:24:47+00:00"
+      },
+      {
+        "titulo": "Gabriele Bartolini: CloudNativePG 1.31: resilient failover, secure defaults and PostgreSQL 19",
+        "link": "https://postgr.es/p/9H6",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T12:18:00+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: Postgres 19 broke every trend the project tracks [VIDEO]",
+        "link": "https://postgr.es/p/9H5",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T08:00:00+00:00"
+      },
+      {
+        "titulo": "Aleksei Aleinikov: PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog",
+        "link": "https://postgr.es/p/9H4",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T05:45:10+00:00"
+      },
+      {
+        "titulo": "Introducing Major Version Upgrades for Postgres",
+        "link": "https://planetscale.com/blog/introducing-postgres-major-version-upgrades",
+        "fonte": "PlanetScale",
+        "data": "2026-12-10T00:01:00+00:00"
+      },
+      {
+        "titulo": "Retiring P-256 and moving to post-quantum TLS",
+        "link": "https://planetscale.com/blog/retiring-p-256-post-quantum-tls",
+        "fonte": "PlanetScale",
+        "data": "2026-12-10T00:00:00+00:00"
+      }
+    ]
+  }
+}
