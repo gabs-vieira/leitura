@@ -1,0 +1,178 @@
+{
+  "deep": {
+    "data": "2026-12-11",
+    "titulo": "Elliptic curve cryptography",
+    "link": "https://planetscale.com/blog/elliptic-curve-cryptography",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "The internet is freaking out over security right now. But you. You are different! Instead of panicking, you're going to use this jolt of security urgency to educate yourself on how things actually work, and proceed to…",
+    "minutos": 12,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  "news": {
+    "IA": [
+      {
+        "titulo": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "fonte": "Latent Space",
+        "data": "2026-12-12T01:57:00+00:00"
+      },
+      {
+        "titulo": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T23:52:35+00:00"
+      },
+      {
+        "titulo": "datasette-graphql 3.2a0",
+        "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T21:16:05+00:00"
+      },
+      {
+        "titulo": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
+        "link": "https://tldr.tech/ai/2026-12-11",
+        "fonte": "TLDR AI",
+        "data": "2026-12-11T00:00:00+00:00"
+      },
+      {
+        "titulo": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T23:29:13+00:00"
+      },
+      {
+        "titulo": "sqlite-utils 4.3",
+        "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-10T23:17:18+00:00"
+      },
+      {
+        "titulo": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "link": "https://latent.space/p/lovable/",
+        "fonte": "Latent Space",
+        "data": "2026-12-10T21:51:50+00:00"
+      },
+      {
+        "titulo": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "link": "https://latent.space/p/decision-models-security/",
+        "fonte": "Latent Space",
+        "data": "2026-12-10T14:00:00+00:00"
+      }
+    ],
+    "Backend": [
+      {
+        "titulo": "minicdc: CDC leve em Go — MySQL binlog → RabbitMQ, sem Debezium e sem Kafka",
+        "link": "https://www.tabnews.com.br/damtaipu/minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka",
+        "fonte": "TabNews",
+        "data": "2026-12-12T01:25:44+00:00"
+      },
+      {
+        "titulo": "Revisando os sinais que uma busca SETI jogou fora",
+        "link": "https://www.tabnews.com.br/jamespcluiz/revisando-os-sinais-que-uma-busca-seti-jogou-fora",
+        "fonte": "TabNews",
+        "data": "2026-12-12T01:02:53+00:00"
+      },
+      {
+        "titulo": "Quanto vale 1.234? Como evitar erros silenciosos ao importar um CSV em Python",
+        "link": "https://www.tabnews.com.br/StimulEdu/quanto-vale-1-234-como-evitar-erros-silenciosos-ao-importar-um-csv-em-python",
+        "fonte": "TabNews",
+        "data": "2026-12-12T00:52:46+00:00"
+      },
+      {
+        "titulo": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+        "link": "https://arxiv.org/abs/2509.24372",
+        "fonte": "Lobsters",
+        "data": "2026-12-12T00:40:38+00:00"
+      },
+      {
+        "titulo": "An Agreement with André, and What's Next",
+        "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+        "fonte": "Lobsters",
+        "data": "2026-12-12T00:09:42+00:00"
+      },
+      {
+        "titulo": "FortiGate IKEv2 no Linux: como contornei a falta de um cliente oficial usando Docker e WireGuard",
+        "link": "https://www.tabnews.com.br/JeielMiranda/fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard",
+        "fonte": "TabNews",
+        "data": "2026-12-12T00:03:08+00:00"
+      },
+      {
+        "titulo": "Hundreds of papers report randomly generated numbers as data",
+        "link": "https://blacklight.science/posts/papers-report-rng-data",
+        "fonte": "Lobsters",
+        "data": "2026-12-11T23:37:49+00:00"
+      },
+      {
+        "titulo": "Pitch: BRaia-4B, um modelo brasileiro pequeno para atendimento no WhatsApp que não inventa preço",
+        "link": "https://www.tabnews.com.br/BRaiaBrasil/pitch-braia-4b-um-modelo-brasileiro-pequeno-para-atendimento-no-whatsapp-que-nao-inventa-preco",
+        "fonte": "TabNews",
+        "data": "2026-12-11T22:56:59+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Stéphane VAROQUI: Analytics in replication-manager 4.0.1 and on Cloud18",
+        "link": "https://postgr.es/p/9Hj",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T18:00:00+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: postgres.scot December 2026: Data Vault, PostgreSQL 19 & what's next for January 2027",
+        "link": "https://postgr.es/p/9Hh",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T14:41:00+00:00"
+      },
+      {
+        "titulo": "Nikolay Samokhvalov: DBLab 5 beta and DBLab Cloud: git worktree for Postgres",
+        "link": "https://postgr.es/p/9Hk",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T14:00:00+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: New why-upgrade.depesz.com",
+        "link": "https://postgr.es/p/9Hf",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T11:45:22+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: DOAG 2026 [UNLOGGED]",
+        "link": "https://postgr.es/p/9Hi",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T10:00:00+00:00"
+      },
+      {
+        "titulo": "Frank Glück: Optimize PostgreSQL Indexes: Maintenance, Monitoring, Setup",
+        "link": "https://postgr.es/p/9He",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T07:00:00+00:00"
+      },
+      {
+        "titulo": "can goktug ozdem: Before the First Tenant Moves: SQL Server to PostgreSQL",
+        "link": "https://postgr.es/p/9Hc",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T00:00:00+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: On the Simple Talk podcast: PostgreSQL careers, community, and cold storage",
+        "link": "https://postgr.es/p/9H8",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-10T15:36:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Software factories should have a low output volume",
+        "link": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-11T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-10T17:36:16+00:00"
+      }
+    ]
+  }
+}

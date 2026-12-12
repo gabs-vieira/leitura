@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-11",
+    "titulo": "Elliptic curve cryptography",
+    "link": "https://planetscale.com/blog/elliptic-curve-cryptography",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "The internet is freaking out over security right now. But you. You are different! Instead of panicking, you're going to use this jolt of security urgency to educate yourself on how things actually work, and proceed to…",
+    "minutos": 12,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  {
     "data": "2026-12-10",
     "titulo": "Reescrevi meu Frank Mega, de Rails pra Rust/Topcoat",
     "link": "https://www.akitaonrails.com/2026/12/10/reescrevi-meu-frank-mega-de-rails-pra-rust-topcoat/",
