@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-12",
+    "titulo": "Software bugs are socially constructed",
+    "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "Software bugs are socially constructed. They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent 1 from any human…",
+    "minutos": 5,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  {
     "data": "2026-12-11",
     "titulo": "Elliptic curve cryptography",
     "link": "https://planetscale.com/blog/elliptic-curve-cryptography",

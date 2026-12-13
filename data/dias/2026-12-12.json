@@ -1,0 +1,166 @@
+{
+  "deep": {
+    "data": "2026-12-12",
+    "titulo": "Software bugs are socially constructed",
+    "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "Software bugs are socially constructed. They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent 1 from any human…",
+    "minutos": 5,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
+        "link": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl",
+        "fonte": "TabNews",
+        "data": "2026-12-13T00:29:36+00:00"
+      },
+      {
+        "titulo": "Uso o Git como banco de dados temporal de indicadores econômicos, e hoje o site passou de 815 páginas",
+        "link": "https://www.tabnews.com.br/iosbilario/uso-o-git-como-banco-de-dados-temporal-de-indicadores-economicos-e-hoje-o-site-passou-de-815-paginas",
+        "fonte": "TabNews",
+        "data": "2026-12-12T23:36:04+00:00"
+      },
+      {
+        "titulo": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+        "link": "https://subjective.work/blog/saenguine/en.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-12T23:29:40+00:00"
+      },
+      {
+        "titulo": "A Proof Annotation Language for C#",
+        "link": "https://risemsr.github.io/blog/2026-12-12-palcs/",
+        "fonte": "Lobsters",
+        "data": "2026-12-12T23:11:01+00:00"
+      },
+      {
+        "titulo": "microecta: A lightweight library for enumerative program synthesis",
+        "link": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
+        "fonte": "Lobsters",
+        "data": "2026-12-12T21:53:13+00:00"
+      },
+      {
+        "titulo": "Alguém com experiência em programação para drone?",
+        "link": "https://www.tabnews.com.br/phael/alguem-com-experiencia-em-programacao-para-drone",
+        "fonte": "TabNews",
+        "data": "2026-12-12T21:52:16+00:00"
+      },
+      {
+        "titulo": "Pitch: Fiz as rádios do GTA tocando \"ao vivo\" no navegador, sem backend nenhum",
+        "link": "https://www.tabnews.com.br/c0s0/fiz-as-radios-do-gta-tocando-ao-vivo-no-navegador-sem-backend-nenhum",
+        "fonte": "TabNews",
+        "data": "2026-12-12T21:45:33+00:00"
+      },
+      {
+        "titulo": "I found re-used images in Alzheimer's papers",
+        "link": "https://science.caseyhandmer.com/alzheimers/",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-12-12T21:44:48+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-12T23:54:53+00:00"
+      },
+      {
+        "titulo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "fonte": "Latent Space",
+        "data": "2026-12-12T04:30:34+00:00"
+      },
+      {
+        "titulo": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "fonte": "Latent Space",
+        "data": "2026-12-12T01:57:00+00:00"
+      },
+      {
+        "titulo": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T23:52:35+00:00"
+      },
+      {
+        "titulo": "GPT-6.3 Astra",
+        "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T22:30:41+00:00"
+      },
+      {
+        "titulo": "datasette-graphql 3.2a0",
+        "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T21:16:05+00:00"
+      },
+      {
+        "titulo": "Unpatched critical vulnerabilities in orjson",
+        "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-11T08:30:19+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Everything that hasn't changed",
+        "link": "https://lethain.com/everything-that-hasnt-changed/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-12T13:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.",
+        "link": "https://postgr.es/p/9Hl",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-12T06:00:00+00:00"
+      },
+      {
+        "titulo": "Jan Kristof Nidzwetzki: Tracing PostgreSQL Production Builds with eBPF and DWARF",
+        "link": "https://postgr.es/p/9Hm",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-12T00:00:00+00:00"
+      },
+      {
+        "titulo": "Stéphane VAROQUI: Analytics in replication-manager 4.0.1 and on Cloud18",
+        "link": "https://postgr.es/p/9Hj",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T18:00:00+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: postgres.scot December 2026: Data Vault, PostgreSQL 19 & what's next for January 2027",
+        "link": "https://postgr.es/p/9Hh",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T14:41:00+00:00"
+      },
+      {
+        "titulo": "Nikolay Samokhvalov: DBLab 5 beta and DBLab Cloud: git worktree for Postgres",
+        "link": "https://postgr.es/p/9Hk",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T14:00:00+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: New why-upgrade.depesz.com",
+        "link": "https://postgr.es/p/9Hf",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T11:45:22+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: DOAG 2026 [UNLOGGED]",
+        "link": "https://postgr.es/p/9Hi",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T10:00:00+00:00"
+      },
+      {
+        "titulo": "Frank Glück: Optimize PostgreSQL Indexes: Maintenance, Monitoring, Setup",
+        "link": "https://postgr.es/p/9He",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-11T07:00:00+00:00"
+      }
+    ]
+  }
+}
