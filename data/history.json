@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-13",
+    "titulo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts…",
+    "minutos": 42,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  {
     "data": "2026-12-12",
     "titulo": "Software bugs are socially constructed",
     "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/",

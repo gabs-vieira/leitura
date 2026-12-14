@@ -1,0 +1,142 @@
+{
+  "deep": {
+    "data": "2026-12-13",
+    "titulo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts…",
+    "minutos": 42,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook",
+        "link": "https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook",
+        "fonte": "TabNews",
+        "data": "2026-12-13T23:57:50+00:00"
+      },
+      {
+        "titulo": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+        "link": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/",
+        "fonte": "Lobsters",
+        "data": "2026-12-13T23:25:25+00:00"
+      },
+      {
+        "titulo": "2 MÉTODOS GRÁTIS PARA CONSEGUIR DOMÍNIO PROFISSIONAL PRO SEU SITE! Sem Gastar Nada",
+        "link": "https://www.tabnews.com.br/JuanMathewsRebelloSantos/2-metodos-gratis-para-conseguir-dominio-profissional-pro-seu-site-sem-gastar-nada",
+        "fonte": "TabNews",
+        "data": "2026-12-13T23:03:39+00:00"
+      },
+      {
+        "titulo": "Quando a capa está no card, mas some no player",
+        "link": "https://www.tabnews.com.br/lokkffk/quando-a-capa-esta-no-card-mas-some-no-player",
+        "fonte": "TabNews",
+        "data": "2026-12-13T22:46:35+00:00"
+      },
+      {
+        "titulo": "se puder me dar um norte rs",
+        "link": "https://www.tabnews.com.br/squalottb/se-puder-me-dar-um-norte-rs",
+        "fonte": "TabNews",
+        "data": "2026-12-13T22:15:51+00:00"
+      },
+      {
+        "titulo": "Airdrop: conceito, objetivos e as distribuições de maior valor da história",
+        "link": "https://www.tabnews.com.br/brawob789/airdrop-conceito-objetivos-e-as-distribuicoes-de-maior-valor-da-historia",
+        "fonte": "TabNews",
+        "data": "2026-12-13T21:55:32+00:00"
+      },
+      {
+        "titulo": "Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows",
+        "link": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
+        "fonte": "TabNews",
+        "data": "2026-12-13T21:09:15+00:00"
+      },
+      {
+        "titulo": "Pitch: Implementei Pix BR Code (EMVCo + CRC16) e QR Code ISO/IEC 18004 em JS puro offline (sem dependências)",
+        "link": "https://www.tabnews.com.br/selofirme/implementei-pix-br-code-emvco-crc16-e-qr-code-iso-iec-18004-em-js-puro-offline-sem-dependencias",
+        "fonte": "TabNews",
+        "data": "2026-12-13T20:34:53+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed",
+        "link": "https://postgr.es/p/9Hq",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T22:30:12+00:00"
+      },
+      {
+        "titulo": "Radim Marek: The (SELECT ...) in your RLS policy",
+        "link": "https://postgr.es/p/9Hp",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T21:45:37+00:00"
+      },
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 48",
+        "link": "https://postgr.es/p/9Ho",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T15:24:10+00:00"
+      },
+      {
+        "titulo": "Frank Glück: pgvector: AI Search Directly in PostgreSQL",
+        "link": "https://postgr.es/p/9Hn",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T07:00:00+00:00"
+      },
+      {
+        "titulo": "Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.",
+        "link": "https://postgr.es/p/9Hl",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-12T06:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-13T22:16:51+00:00"
+      },
+      {
+        "titulo": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-12T23:54:53+00:00"
+      },
+      {
+        "titulo": "datasette-auth-atproto 0.1",
+        "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-12T23:35:39+00:00"
+      },
+      {
+        "titulo": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "fonte": "Latent Space",
+        "data": "2026-12-12T01:57:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Software bugs are socially constructed",
+        "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-13T00:00:00+00:00"
+      },
+      {
+        "titulo": "AI cyberattacks will be good for software engineers",
+        "link": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-13T00:00:00+00:00"
+      },
+      {
+        "titulo": "Everything that hasn't changed",
+        "link": "https://lethain.com/everything-that-hasnt-changed/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-12T13:00:00+00:00"
+      }
+    ]
+  }
+}
