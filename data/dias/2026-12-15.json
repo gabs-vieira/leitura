@@ -1,0 +1,154 @@
+{
+  "deep": {
+    "data": "2026-12-15",
+    "titulo": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "fonte": "Cloudflare Blog",
+    "tema": "Backend",
+    "resumo": "Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of…",
+    "minutos": 7,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro",
+        "link": "https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro",
+        "fonte": "TabNews",
+        "data": "2026-12-15T05:52:53+00:00"
+      },
+      {
+        "titulo": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
+        "link": "https://nadi.nl/open-call",
+        "fonte": "Lobsters",
+        "data": "2026-12-15T05:47:22+00:00"
+      },
+      {
+        "titulo": "Como transformar uma ilustração científica “achatada” em SVG editável",
+        "link": "https://www.tabnews.com.br/julianmercer/como-transformar-uma-ilustracao-cientifica-achatada-em-svg-editavel",
+        "fonte": "TabNews",
+        "data": "2026-12-15T05:24:22+00:00"
+      },
+      {
+        "titulo": "Pitch: Kontrol, o app de finanças que nasceu de uma planilha quebrada e foi do Java Swing ao Next.js",
+        "link": "https://www.tabnews.com.br/mthsleandro/pitch-kontrol-o-app-de-financas-que-nasceu-de-uma-planilha-quebrada-e-foi-do-java-swing-ao-next-js",
+        "fonte": "TabNews",
+        "data": "2026-12-15T04:38:21+00:00"
+      },
+      {
+        "titulo": "Pitch: TenKay, dados no navegador e a matemática de quando parar",
+        "link": "https://www.tabnews.com.br/MDawg74/pitch-tenkay-dados-no-navegador-e-a-matematica-de-quando-parar",
+        "fonte": "TabNews",
+        "data": "2026-12-15T04:19:58+00:00"
+      },
+      {
+        "titulo": "The Apparent End Of The Road For Oracle VirtualBox",
+        "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+        "fonte": "Lobsters",
+        "data": "2026-12-15T04:13:52+00:00"
+      },
+      {
+        "titulo": "Analisamos 553 vídeos do Kling 4.5 no X (116 prompts originais) e abrimos o dataset em CC BY 4.0",
+        "link": "https://www.tabnews.com.br/apimodels/analisamos-553-videos-do-kling-4-5-preview-no-x-116-prompts-originais-e-abrimos-o-dataset-em-cc-by-4-0",
+        "fonte": "TabNews",
+        "data": "2026-12-15T04:01:25+00:00"
+      },
+      {
+        "titulo": "Website written in both server-side and client-side TorqueScript",
+        "link": "https://serifs.website/posts/making_of.cs",
+        "fonte": "Lobsters",
+        "data": "2026-12-15T04:00:32+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+        "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-14T23:52:55+00:00"
+      },
+      {
+        "titulo": "Quoting Sarah Drasner",
+        "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-14T23:01:10+00:00"
+      },
+      {
+        "titulo": "sqlite-utils 4.4",
+        "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-14T22:41:58+00:00"
+      },
+      {
+        "titulo": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+        "link": "https://tldr.tech/ai/2026-12-14",
+        "fonte": "TLDR AI",
+        "data": "2026-12-14T00:00:00+00:00"
+      },
+      {
+        "titulo": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-13T23:45:15+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add EXPLAIN (IO)",
+        "link": "https://postgr.es/p/9Hv",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T19:34:32+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file",
+        "link": "https://postgr.es/p/9Hu",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T18:59:00+00:00"
+      },
+      {
+        "titulo": "Robert Haas: 'Tis The Season To Submit for pgconf.dev",
+        "link": "https://postgr.es/p/9Ht",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T17:39:00+00:00"
+      },
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part II: Locks on the Replica Read Path and How We Removed Them",
+        "link": "https://postgr.es/p/9Hr",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T13:00:00+00:00"
+      },
+      {
+        "titulo": "Ryan Booz: Capturing Production Query Plans in Postgres: auto_explain for SQL Server DBAs",
+        "link": "https://postgr.es/p/9Hw",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T12:00:00+00:00"
+      },
+      {
+        "titulo": "Richard Yen: When Python Sets the Pace in a Postgres Benchmark",
+        "link": "https://postgr.es/p/9Hs",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-14T06:00:00+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed",
+        "link": "https://postgr.es/p/9Hq",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T22:30:12+00:00"
+      },
+      {
+        "titulo": "Radim Marek: The (SELECT ...) in your RLS policy",
+        "link": "https://postgr.es/p/9Hp",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-13T21:45:37+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Human Need: Beauty",
+        "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-14T12:31:00+00:00"
+      }
+    ]
+  }
+}
