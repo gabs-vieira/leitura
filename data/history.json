@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-16",
+    "titulo": "Size and tune your database with Insights Agent",
+    "link": "https://planetscale.com/blog/insights-agent-branch-tuning",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "Got database problems? Just add more resources. More CPU. More storage. Longer timeouts. max_connections=1000 . Always works. Right? Not so much. When you created your database, you estimated the required resources and…",
+    "minutos": 4,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  {
     "data": "2026-12-15",
     "titulo": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
     "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
