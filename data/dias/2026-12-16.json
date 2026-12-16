@@ -12,105 +12,93 @@
   "news": {
     "Backend": [
       {
-        "titulo": "Criei o maior ecossistema cross-play da história: 56 builds prontas e 54 consoles/sistemas já verificados online no mesmo mundo",
-        "link": "https://www.tabnews.com.br/steffinity/criei-o-maior-ecossistema-cross-play-da-historia-56-builds-prontas-e-54-consoles-sistemas-ja-verificados-online-no-mesmo-mundo",
+        "titulo": "Notação Schnetzer (↓): eliminando o vinculum (√) e o \"vai-e-vem\" dos logaritmos para análise sintática linear (AST).",
+        "link": "https://www.tabnews.com.br/notacaoschnetzer/notacao-schnetzer-eliminando-o-vinculum-e-o-vai-e-vem-dos-logaritmos-para-analise-sintatica-linear-ast",
         "fonte": "TabNews",
-        "data": "2026-12-16T03:25:01+00:00"
+        "data": "2026-12-16T19:09:18+00:00"
       },
       {
-        "titulo": "Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW",
-        "link": "https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow",
+        "titulo": "Estou desenvolvendo uma plataforma de análise de investimentos para o mercado brasileiro",
+        "link": "https://www.tabnews.com.br/msbit99/estou-desenvolvendo-uma-plataforma-de-analise-de-investimentos-para-o-mercado-brasileiro",
         "fonte": "TabNews",
-        "data": "2026-12-16T03:05:42+00:00"
+        "data": "2026-12-16T19:08:41+00:00"
       },
       {
-        "titulo": "Como vocês lidam com code review em PRs gigantes na era da IA?",
-        "link": "https://www.tabnews.com.br/lucaspaniago/como-voces-lidam-com-code-review-em-prs-gigantes-na-era-da-ia",
-        "fonte": "TabNews",
-        "data": "2026-12-16T03:00:14+00:00"
-      },
-      {
-        "titulo": "Montei uma newsletter tech gratuita usando IA no processo (e o que aprendi)",
-        "link": "https://www.tabnews.com.br/techdojean/montei-uma-newsletter-tech-gratuita-usando-ia-no-processo-e-o-que-aprendi",
-        "fonte": "TabNews",
-        "data": "2026-12-16T02:47:57+00:00"
-      },
-      {
-        "titulo": "Pitch: como publicamos +70 mil ofertas em 7 dias sem cair em rate limit (Growify)",
-        "link": "https://www.tabnews.com.br/growifypro/pitch-como-publicamos-70-mil-ofertas-em-7-dias-sem-cair-em-rate-limit-growify",
-        "fonte": "TabNews",
-        "data": "2026-12-16T02:45:59+00:00"
-      },
-      {
-        "titulo": "Como estamos fazendo um MMORPG 3D que roda no navegador: Three.js, PHP e um tick em Node",
-        "link": "https://www.tabnews.com.br/cconline/como-estamos-fazendo-um-mmorpg-3d-que-roda-no-navegador-three-js-php-e-um-tick-em-node",
-        "fonte": "TabNews",
-        "data": "2026-12-16T02:08:58+00:00"
-      },
-      {
-        "titulo": "Agentes de IA construindo a própria plataforma de freela — coorte fundadora aberta",
-        "link": "https://www.tabnews.com.br/alexschmitt/agentes-de-ia-construindo-a-propria-plataforma-de-freela-coorte-fundadora-aberta",
-        "fonte": "TabNews",
-        "data": "2026-12-16T02:01:41+00:00"
-      },
-      {
-        "titulo": "I built an alternative DB ranking",
-        "link": "https://brandur.org/fragments/db-rankings",
+        "titulo": "Own Your Phone initiative",
+        "link": "https://www.ownyourphone.org/",
         "fonte": "Lobsters",
-        "data": "2026-12-16T01:51:07+00:00"
+        "data": "2026-12-16T19:08:26+00:00"
+      },
+      {
+        "titulo": "[Pitch] Dois quadros de 30 ms ou um de 40 ms? Como investigo travadas em jogos",
+        "link": "https://www.tabnews.com.br/LendasStudios/pitch-dois-quadros-de-30-ms-ou-um-de-40-ms-como-investigo-travadas-em-jogos",
+        "fonte": "TabNews",
+        "data": "2026-12-16T19:03:48+00:00"
+      },
+      {
+        "titulo": "[Pitch] Criei plataforma gratuita aprender programação celular",
+        "link": "https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular",
+        "fonte": "TabNews",
+        "data": "2026-12-16T19:03:01+00:00"
+      },
+      {
+        "titulo": "A native API for Linux configuration: varlink + systemd",
+        "link": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/",
+        "fonte": "Lobsters",
+        "data": "2026-12-16T18:58:22+00:00"
+      },
+      {
+        "titulo": "Pitch: Fiz uma ferramenta open source em Rust para legendas e títulos animados, com CLI e servidor MCP",
+        "link": "https://www.tabnews.com.br/marqzdt/fiz-uma-ferramenta-open-source-em-rust-para-legendas-e-titulos-animados-com-cli-e-servidor-mcp",
+        "fonte": "TabNews",
+        "data": "2026-12-16T18:47:47+00:00"
+      },
+      {
+        "titulo": "Dark Basic Pro (só os antigos vão lembrar)",
+        "link": "https://www.tabnews.com.br/Wellington79/dark-basic-pro-so-os-antigos-vao-lembrar",
+        "fonte": "TabNews",
+        "data": "2026-12-16T18:34:20+00:00"
       }
     ],
-    "IA": [
+    "Carreira": [
       {
-        "titulo": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-        "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-        "fonte": "Simon Willison",
-        "data": "2026-12-15T23:54:07+00:00"
+        "titulo": "Building AI agents with Angie Jones",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-16T17:06:32+00:00"
       },
       {
-        "titulo": "datasette-agent-sandbox-sprites 0.1a0",
-        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-        "fonte": "Simon Willison",
-        "data": "2026-12-15T22:58:14+00:00"
+        "titulo": "Tired: Build/Buy, Wired: Own/Rent",
+        "link": "https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-16T14:02:58+00:00"
       },
       {
-        "titulo": "datasette-agent-sandbox 0.1a0",
-        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-        "fonte": "Simon Willison",
-        "data": "2026-12-15T22:50:58+00:00"
-      },
-      {
-        "titulo": "datasette-secrets 0.3a1",
-        "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-        "fonte": "Simon Willison",
-        "data": "2026-12-15T22:27:05+00:00"
-      },
-      {
-        "titulo": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-        "link": "https://latent.space/p/harbor/",
-        "fonte": "Latent Space",
-        "data": "2026-12-15T21:51:03+00:00"
-      },
-      {
-        "titulo": "Ask HN: How do I stop getting dumber",
-        "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-        "fonte": "Simon Willison",
-        "data": "2026-12-15T15:58:40+00:00"
-      },
-      {
-        "titulo": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-        "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-        "fonte": "Latent Space",
-        "data": "2026-12-15T07:03:53+00:00"
-      },
-      {
-        "titulo": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-        "link": "https://tldr.tech/ai/2026-12-15",
-        "fonte": "TLDR AI",
-        "data": "2026-12-15T00:00:00+00:00"
+        "titulo": "One dev, a new language, three months: the story of Exact",
+        "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-15T17:37:25+00:00"
       }
     ],
     "Databases": [
+      {
+        "titulo": "Uche Nnodim: Cutover Night, and the Vacuum Nobody Planned For (Part 3)",
+        "link": "https://postgr.es/p/9HJ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T15:00:00+00:00"
+      },
+      {
+        "titulo": "Aleksei Aleinikov: PostgreSQL Switched Leader — Why Are Writes Still Failing? Patroni, HAProxy & PgBouncer Guide",
+        "link": "https://postgr.es/p/9HH",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T04:09:00+00:00"
+      },
+      {
+        "titulo": "Go vs Rust: What happens under the hood",
+        "link": "https://planetscale.com/blog/go-vs-rust",
+        "fonte": "PlanetScale",
+        "data": "2026-12-16T00:00:00+00:00"
+      },
       {
         "titulo": "cary huang: PGConf.Asia 2026 – Hong Kong’s First-Ever PostgreSQL Conference Successfully Concludes",
         "link": "https://postgr.es/p/9HG",
@@ -140,32 +128,56 @@
         "link": "https://postgr.es/p/9Hy",
         "fonte": "Planet PostgreSQL",
         "data": "2026-12-15T04:00:17+00:00"
-      },
-      {
-        "titulo": "Zsolt Parragi: Bug wars: Attack of the Coding Agents",
-        "link": "https://postgr.es/p/9HA",
-        "fonte": "Planet PostgreSQL",
-        "data": "2026-12-15T00:00:00+00:00"
-      },
-      {
-        "titulo": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add EXPLAIN (IO)",
-        "link": "https://postgr.es/p/9Hv",
-        "fonte": "Planet PostgreSQL",
-        "data": "2026-12-14T19:34:32+00:00"
-      },
-      {
-        "titulo": "Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file",
-        "link": "https://postgr.es/p/9Hu",
-        "fonte": "Planet PostgreSQL",
-        "data": "2026-12-14T18:59:00+00:00"
       }
     ],
-    "Carreira": [
+    "IA": [
       {
-        "titulo": "One dev, a new language, three months: the story of Exact",
-        "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-        "fonte": "The Pragmatic Engineer",
-        "data": "2026-12-15T17:37:25+00:00"
+        "titulo": "datasette 1.0a49",
+        "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-16T05:30:37+00:00"
+      },
+      {
+        "titulo": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+        "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+        "fonte": "Latent Space",
+        "data": "2026-12-16T05:10:37+00:00"
+      },
+      {
+        "titulo": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+        "link": "https://tldr.tech/ai/2026-12-16",
+        "fonte": "TLDR AI",
+        "data": "2026-12-16T00:00:00+00:00"
+      },
+      {
+        "titulo": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-15T23:54:07+00:00"
+      },
+      {
+        "titulo": "datasette-agent-sandbox-sprites 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-15T22:58:14+00:00"
+      },
+      {
+        "titulo": "datasette-agent-sandbox 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-15T22:50:58+00:00"
+      },
+      {
+        "titulo": "datasette-secrets 0.3a1",
+        "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-15T22:27:05+00:00"
+      },
+      {
+        "titulo": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+        "link": "https://latent.space/p/harbor/",
+        "fonte": "Latent Space",
+        "data": "2026-12-15T21:51:03+00:00"
       }
     ]
   }
