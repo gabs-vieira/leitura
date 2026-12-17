@@ -1,0 +1,190 @@
+{
+  "deep": {
+    "data": "2026-12-17",
+    "titulo": "Top 5 AI Software Development Trends of 2026",
+    "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "Since we began documenting the rise of the AI engineer in 2023 , software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding…",
+    "minutos": 8,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "API do PNCP na prática: 5 armadilhas que encontrei ao transformar licitações em JSON para agentes de IA",
+        "link": "https://www.tabnews.com.br/BrazilDataTools/api-do-pncp-na-pratica-5-armadilhas-que-encontrei-ao-transformar-licitacoes-em-json-para-agentes-de-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-17T15:19:04+00:00"
+      },
+      {
+        "titulo": "Pitch: Colmei, um app que precisa funcionar onde o celular não pega (offline-first, GPS e bússola com React Native)",
+        "link": "https://www.tabnews.com.br/mateusseger/pitch-colmei-um-app-que-precisa-funcionar-onde-o-celular-nao-pega-offline-first-gps-e-bussola-com-react-native",
+        "fonte": "TabNews",
+        "data": "2026-12-17T15:15:51+00:00"
+      },
+      {
+        "titulo": "Simple Sudoku Solver in z3",
+        "link": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-17T14:55:05+00:00"
+      },
+      {
+        "titulo": "I built a property trading MMO to play with friends over the holidays",
+        "link": "https://realpoly.app/",
+        "fonte": "Lobsters",
+        "data": "2026-12-17T14:53:01+00:00"
+      },
+      {
+        "titulo": "Owning the story and outsourcing visuals to AI",
+        "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+        "fonte": "Martin Fowler",
+        "data": "2026-12-17T14:36:00+00:00"
+      },
+      {
+        "titulo": "Bill C-22's passage is a generational mistake",
+        "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "fonte": "Hacker News (200+ pts)",
+        "data": "2026-12-17T14:24:52+00:00"
+      },
+      {
+        "titulo": "Preciso de um help na play store",
+        "link": "https://www.tabnews.com.br/santosfk/preciso-de-um-help-na-play-store",
+        "fonte": "TabNews",
+        "data": "2026-12-17T14:24:14+00:00"
+      },
+      {
+        "titulo": "Pitch: o que aprendi construindo e publicando três apps Android sozinho, do Android TV à localização em 15 idiomas",
+        "link": "https://www.tabnews.com.br/jonasdesouzajr/pitch-o-que-aprendi-construindo-e-publicando-tres-apps-android-sozinho-do-android-tv-a-localizacao-em-15-idiomas",
+        "fonte": "TabNews",
+        "data": "2026-12-17T14:02:08+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "SHRIDHAR KHANAL: PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (Part 2)",
+        "link": "https://postgr.es/p/9HX",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T15:00:00+00:00"
+      },
+      {
+        "titulo": "Henrietta Dombrovskaya: My Interview on Buzz Cast",
+        "link": "https://postgr.es/p/9HW",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T12:06:03+00:00"
+      },
+      {
+        "titulo": "Frank Glück: Millions of SEC Filings in PostgreSQL: Architecture of a High-Performance Financial Data Platform",
+        "link": "https://postgr.es/p/9HV",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T07:00:00+00:00"
+      },
+      {
+        "titulo": "Lukas Fittl: PostgreSQL Best Practices: Performance Tuning for Postgres 18, 19 and Future Releases",
+        "link": "https://postgr.es/p/9HU",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T05:30:30+00:00"
+      },
+      {
+        "titulo": "Jeremy Schneider: pg_duckdb COPY Parquet Out of Memory Error",
+        "link": "https://postgr.es/p/9HK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T20:04:28+00:00"
+      },
+      {
+        "titulo": "Uche Nnodim: Cutover Night, and the Vacuum Nobody Planned For (Part 3)",
+        "link": "https://postgr.es/p/9HJ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T15:00:00+00:00"
+      },
+      {
+        "titulo": "Aleksei Aleinikov: PostgreSQL Switched Leader — Why Are Writes Still Failing? Patroni, HAProxy & PgBouncer Guide",
+        "link": "https://postgr.es/p/9HH",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T04:09:00+00:00"
+      },
+      {
+        "titulo": "Go vs Rust: What happens under the hood",
+        "link": "https://planetscale.com/blog/go-vs-rust",
+        "fonte": "PlanetScale",
+        "data": "2026-12-16T00:00:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Human Need: Mastery",
+        "link": "https://newsletter.kentbeck.com/p/human-need-mastery",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-17T14:29:29+00:00"
+      },
+      {
+        "titulo": "Building AI agents with Angie Jones",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-16T17:06:32+00:00"
+      },
+      {
+        "titulo": "Tired: Build/Buy, Wired: Own/Rent",
+        "link": "https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent",
+        "fonte": "Tidy First? (Kent Beck)",
+        "data": "2026-12-16T14:02:58+00:00"
+      },
+      {
+        "titulo": "One dev, a new language, three months: the story of Exact",
+        "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-15T17:37:25+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+        "link": "https://latent.space/p/langchain-agents/",
+        "fonte": "Latent Space",
+        "data": "2026-12-17T14:07:52+00:00"
+      },
+      {
+        "titulo": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+        "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+        "fonte": "Latent Space",
+        "data": "2026-12-17T08:45:17+00:00"
+      },
+      {
+        "titulo": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+        "link": "https://latent.space/p/dyno/",
+        "fonte": "Latent Space",
+        "data": "2026-12-17T02:22:56+00:00"
+      },
+      {
+        "titulo": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
+        "link": "https://tldr.tech/ai/2026-12-17",
+        "fonte": "TLDR AI",
+        "data": "2026-12-17T00:00:00+00:00"
+      },
+      {
+        "titulo": "Datasette Enrichments (Datasette Advent Day 16)",
+        "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-16T23:54:15+00:00"
+      },
+      {
+        "titulo": "xkcd 3338: Internet Friends",
+        "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-16T22:17:40+00:00"
+      },
+      {
+        "titulo": "California Brown Pelican",
+        "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-16T16:35:00+00:00"
+      },
+      {
+        "titulo": "datasette 1.0a49",
+        "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-16T05:30:37+00:00"
+      }
+    ]
+  }
+}
