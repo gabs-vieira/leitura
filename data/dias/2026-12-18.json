@@ -1,0 +1,184 @@
+{
+  "deep": {
+    "data": "2026-12-18",
+    "titulo": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "link": "https://latent.space/p/ainews-claude-conjectures/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude…",
+    "minutos": 37,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": ".local, .lan, home.arpa ou .internal: qual sufixo usar na rede de casa (e o que muda no HTTPS)",
+        "link": "https://www.tabnews.com.br/bmarino01/local-lan-home-arpa-ou-internal-qual-sufixo-usar-na-rede-de-casa-e-o-que-muda-no-https",
+        "fonte": "TabNews",
+        "data": "2026-12-18T15:18:02+00:00"
+      },
+      {
+        "titulo": "Memoria de autoskills aberta",
+        "link": "https://www.tabnews.com.br/EdilsonMaia/memoria-de-autoskills-aberta",
+        "fonte": "TabNews",
+        "data": "2026-12-18T14:59:09+00:00"
+      },
+      {
+        "titulo": "Spec2Repo: agentes de IA passam em 91,9% dos testes, mas só 8,7% dos projetos saem completos",
+        "link": "https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos",
+        "fonte": "TabNews",
+        "data": "2026-12-18T14:58:47+00:00"
+      },
+      {
+        "titulo": "Leading through uncertainty: Lessons from managing ML teams",
+        "link": "https://building.nu.com/leading-through-uncertainty-lessons-from-managing-ml-teams/",
+        "fonte": "Building Nubank",
+        "data": "2026-12-18T14:37:29+00:00"
+      },
+      {
+        "titulo": "Pitch: como a equipe FeedTamer fez uma extensão entender qualquer link de canal do YouTube e ocultar os Shorts por padrão",
+        "link": "https://www.tabnews.com.br/FeedTamer/pitch-como-a-equipe-feedtamer-fez-uma-extensao-entender-qualquer-link-de-canal-do-youtube-e-ocultar-os-shorts-por-padrao",
+        "fonte": "TabNews",
+        "data": "2026-12-18T14:33:36+00:00"
+      },
+      {
+        "titulo": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+        "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-18T14:16:00+00:00"
+      },
+      {
+        "titulo": "The irony behind Anna's Archive shutdown",
+        "link": "https://carette.xyz/posts/money_vs_justice/",
+        "fonte": "Lobsters",
+        "data": "2026-12-18T13:50:31+00:00"
+      },
+      {
+        "titulo": "Criei um gerenciador de área de transferência pro Mac e descobri que até colar um texto tem seus desafios",
+        "link": "https://www.tabnews.com.br/lucasruon/criei-um-gerenciador-de-area-de-transferencia-pro-mac-e-descobri-que-ate-colar-um-texto-tem-seus-desafios",
+        "fonte": "TabNews",
+        "data": "2026-12-18T13:45:20+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+        "link": "https://latent.space/p/atlassian/",
+        "fonte": "Latent Space",
+        "data": "2026-12-18T15:00:00+00:00"
+      },
+      {
+        "titulo": "Quoting Hang Xu",
+        "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T08:03:51+00:00"
+      },
+      {
+        "titulo": "llm-openai-via-codex 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T07:10:13+00:00"
+      },
+      {
+        "titulo": "Quoting Gilad Edelman",
+        "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T00:27:27+00:00"
+      },
+      {
+        "titulo": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
+        "link": "https://tldr.tech/ai/2026-12-18",
+        "fonte": "TLDR AI",
+        "data": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "titulo": "UK mountains in the Grand Canyon",
+        "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-17T22:32:19+00:00"
+      },
+      {
+        "titulo": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+        "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-17T21:14:21+00:00"
+      },
+      {
+        "titulo": "Top 5 AI Software Development Trends of 2026",
+        "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+        "fonte": "Latent Space",
+        "data": "2026-12-17T15:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 49",
+        "link": "https://postgr.es/p/9H-",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-18T12:04:56+00:00"
+      },
+      {
+        "titulo": "Mayur B.: FOSDEM 2027: Single-Threaded Attendee, Multi-Threaded Curiosity",
+        "link": "https://postgr.es/p/9HZ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T17:22:10+00:00"
+      },
+      {
+        "titulo": "SHRIDHAR KHANAL: PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (Part 2)",
+        "link": "https://postgr.es/p/9HX",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T15:00:00+00:00"
+      },
+      {
+        "titulo": "Ahsan Hadi: No More Maintenance Windows: REPACK CONCURRENTLY in PostgreSQL 19",
+        "link": "https://postgr.es/p/9HY",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T14:41:30+00:00"
+      },
+      {
+        "titulo": "Henrietta Dombrovskaya: My Interview on Buzz Cast",
+        "link": "https://postgr.es/p/9HW",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T12:06:03+00:00"
+      },
+      {
+        "titulo": "Frank Glück: Millions of SEC Filings in PostgreSQL: Architecture of a High-Performance Financial Data Platform",
+        "link": "https://postgr.es/p/9HV",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T07:00:00+00:00"
+      },
+      {
+        "titulo": "Lukas Fittl: PostgreSQL Best Practices: Performance Tuning for Postgres 18, 19 and Future Releases",
+        "link": "https://postgr.es/p/9HU",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T05:30:30+00:00"
+      },
+      {
+        "titulo": "Jeremy Schneider: pg_duckdb COPY Parquet Out of Memory Error",
+        "link": "https://postgr.es/p/9HK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-16T20:04:28+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "The internet didn't get worse, you just got old",
+        "link": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-17T18:23:06+00:00"
+      },
+      {
+        "titulo": "Building AI agents with Angie Jones",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-16T17:06:32+00:00"
+      }
+    ]
+  }
+}
