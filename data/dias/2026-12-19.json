@@ -1,0 +1,160 @@
+{
+  "deep": {
+    "data": "2026-12-19",
+    "titulo": "The internet didn't get worse, you just got old",
+    "link": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no real social media, and what there was — LiveJournal,…",
+    "minutos": 4,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+        "link": "https://arxiv.org/abs/2612.22869",
+        "fonte": "Lobsters",
+        "data": "2026-12-19T14:36:44+00:00"
+      },
+      {
+        "titulo": "Fiz um teste de teclado ABNT2 que roda só no navegador: como detectar se o Windows está com o layout errado",
+        "link": "https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado",
+        "fonte": "TabNews",
+        "data": "2026-12-19T14:35:31+00:00"
+      },
+      {
+        "titulo": "Pix recebido à noite ou no fim de semana terá trava de R$ 7 mil a partir de março — e quem desenvolve pagamento precisa se preparar",
+        "link": "https://www.tabnews.com.br/hebertcisco/pix-recebido-a-noite-ou-no-fim-de-semana-tera-trava-de-r-7-mil-a-partir-de-marco-e-quem-desenvolve-pagamento-precisa-se-preparar",
+        "fonte": "TabNews",
+        "data": "2026-12-19T14:31:37+00:00"
+      },
+      {
+        "titulo": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+        "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-19T14:17:00+00:00"
+      },
+      {
+        "titulo": "As questões do ENEM em que só 6% acertaram, segundo os microdados do INEP",
+        "link": "https://www.tabnews.com.br/henriquezw/as-questoes-do-enem-em-que-so-6-por-cento-acertaram-segundo-os-microdados-do-inep",
+        "fonte": "TabNews",
+        "data": "2026-12-19T14:04:07+00:00"
+      },
+      {
+        "titulo": "Como desativar a dublagem automática do YouTube no iPhone e traduzir vídeos para português sem voz robótica",
+        "link": "https://www.tabnews.com.br/croontv/como-desativar-a-dublagem-automatica-do-youtube-no-iphone-e-traduzir-videos-para-portugues-sem-voz-robotica",
+        "fonte": "TabNews",
+        "data": "2026-12-19T13:59:26+00:00"
+      },
+      {
+        "titulo": "Progress on Fearless SIMD since v1.0",
+        "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+        "fonte": "Lobsters",
+        "data": "2026-12-19T13:32:48+00:00"
+      },
+      {
+        "titulo": "MCP no NestJS e o que muda quando a IA ganha permissão nas suas APIs",
+        "link": "https://www.tabnews.com.br/Tomaz/mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis",
+        "fonte": "TabNews",
+        "data": "2026-12-19T13:04:57+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "fonte": "Latent Space",
+        "data": "2026-12-19T06:17:33+00:00"
+      },
+      {
+        "titulo": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T21:31:00+00:00"
+      },
+      {
+        "titulo": "datasette-import-from-url 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T19:58:31+00:00"
+      },
+      {
+        "titulo": "datasette-open-data-search 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T19:54:46+00:00"
+      },
+      {
+        "titulo": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "link": "https://latent.space/p/databricks-unity-ontology/",
+        "fonte": "Latent Space",
+        "data": "2026-12-18T17:59:00+00:00"
+      },
+      {
+        "titulo": "ijson-pyodide 3.6.0.post1",
+        "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T17:30:39+00:00"
+      },
+      {
+        "titulo": "datasette-unsafe-root-for-all 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T15:33:37+00:00"
+      },
+      {
+        "titulo": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+        "link": "https://latent.space/p/atlassian/",
+        "fonte": "Latent Space",
+        "data": "2026-12-18T15:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jimmy Angelakos: pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+        "link": "https://postgr.es/p/9H_",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-18T16:05:00+00:00"
+      },
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 49",
+        "link": "https://postgr.es/p/9H-",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-18T12:04:56+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: pgconf.pl 2026 [UNLOGGED]",
+        "link": "https://postgr.es/p/9I0",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-18T10:00:00+00:00"
+      },
+      {
+        "titulo": "Announcing external shards in Neki",
+        "link": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+        "fonte": "PlanetScale",
+        "data": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "titulo": "Mayur B.: FOSDEM 2027: Single-Threaded Attendee, Multi-Threaded Curiosity",
+        "link": "https://postgr.es/p/9HZ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T17:22:10+00:00"
+      },
+      {
+        "titulo": "SHRIDHAR KHANAL: PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (Part 2)",
+        "link": "https://postgr.es/p/9HX",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-17T15:00:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-17T18:23:06+00:00"
+      }
+    ]
+  }
+}
