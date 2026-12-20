@@ -1,0 +1,128 @@
+{
+  "deep": {
+    "data": "2026-12-20",
+    "titulo": "Muse Glimmer 1.5: o novo topo dos Open Weight locais",
+    "link": "https://www.akitaonrails.com/2026/12/19/muse-glimmer-1-5-o-novo-topo-dos-open-weight-locais/",
+    "fonte": "AkitaOnRails",
+    "tema": "Backend",
+    "resumo": "Nas últimas semanas, toda a minha bateria de testes de LLMs open-weight girou em torno de um filtro bem prático: modelos que rodem com folga e velocidade real dentro da minha RTX 5090 de 32 GB, sem transformar o PC numa…",
+    "minutos": 14,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Pitch: Não sou programador, construí um SaaS com IA porque eu esquecia de cobrar meus clientes — procuro 15 freelancers pra testar grátis",
+        "link": "https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis",
+        "fonte": "TabNews",
+        "data": "2026-12-20T14:53:51+00:00"
+      },
+      {
+        "titulo": "You can tell",
+        "link": "https://asciipr0n.com/bonnie/art.html",
+        "fonte": "Lobsters",
+        "data": "2026-12-20T14:37:38+00:00"
+      },
+      {
+        "titulo": "Built it, own it",
+        "link": "https://carette.xyz/posts/one_project_all_responsible/",
+        "fonte": "Lobsters",
+        "data": "2026-12-20T14:33:42+00:00"
+      },
+      {
+        "titulo": "CEO da Sony afirma que lançar PlayStation 6 não é prioridade no momento",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/ceo-da-sony-afirma-que-lancar-playstation-6-nao-e-prioridade-no-momento",
+        "fonte": "TabNews",
+        "data": "2026-12-20T14:32:31+00:00"
+      },
+      {
+        "titulo": "Compiler Explorer foi invadido com exploit de kernel — e o atacante provavelmente usava IA",
+        "link": "https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-20T14:30:16+00:00"
+      },
+      {
+        "titulo": "Buscas sobre como tirar o Muse do WhatsApp disparam mais de 5.000% no Google",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/buscas-sobre-como-tirar-o-muse-do-whatsapp-disparam-mais-de-5-000-por-cento-no-google",
+        "fonte": "TabNews",
+        "data": "2026-12-20T14:23:29+00:00"
+      },
+      {
+        "titulo": "Forma grátis de achar vagas na área de dados e mais alguns recursos interessantes",
+        "link": "https://www.tabnews.com.br/andredourado/forma-gratis-de-achar-vagas-na-area-de-dados-e-mais-alguns-recursos-interessantes",
+        "fonte": "TabNews",
+        "data": "2026-12-20T14:15:37+00:00"
+      },
+      {
+        "titulo": "The idea was so cool, I just had to try it",
+        "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+        "fonte": "Lobsters",
+        "data": "2026-12-20T14:13:15+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+        "link": "https://postgr.es/p/9I3",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T06:00:00+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+        "link": "https://postgr.es/p/9H_",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-18T16:05:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-19T23:56:01+00:00"
+      },
+      {
+        "titulo": "Quoting Maciej Cegłowski",
+        "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-19T21:53:24+00:00"
+      },
+      {
+        "titulo": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "fonte": "Latent Space",
+        "data": "2026-12-19T06:17:33+00:00"
+      },
+      {
+        "titulo": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T21:31:00+00:00"
+      },
+      {
+        "titulo": "datasette-import-from-url 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T19:58:31+00:00"
+      },
+      {
+        "titulo": "datasette-open-data-search 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T19:54:46+00:00"
+      },
+      {
+        "titulo": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "link": "https://latent.space/p/databricks-unity-ontology/",
+        "fonte": "Latent Space",
+        "data": "2026-12-18T17:59:00+00:00"
+      },
+      {
+        "titulo": "ijson-pyodide 3.6.0.post1",
+        "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-18T17:30:39+00:00"
+      }
+    ]
+  }
+}
