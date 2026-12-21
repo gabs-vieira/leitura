@@ -1,0 +1,156 @@
+{
+  "deep": {
+    "data": "2026-12-21",
+    "titulo": "Specular: Push-Button Model Checking of Real-World Systems",
+    "link": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
+    "fonte": "Murat Demirbas (Metadata)",
+    "tema": "Databases",
+    "resumo": "Concurrent and distributed systems (today this is almost any software system) fail in subtle ways. Concurrency is tricky and coordination is hard. If you are too strict, you will kill the performance, and if you are too…",
+    "minutos": 12,
+    "pergunta": "Explique a ideia central em 3 frases, como se fosse pra um colega júnior."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-21T18:20:00+00:00"
+      },
+      {
+        "titulo": "Receita de empresas que projetam chips cresce 81% graças à IA",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/receita-de-empresas-que-projetam-chips-cresce-81-por-cento-gracas-a-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-21T18:00:45+00:00"
+      },
+      {
+        "titulo": "Fiz um joguinho para estudar System Design de forma visual",
+        "link": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:43:43+00:00"
+      },
+      {
+        "titulo": "Pitch: auttickn, vídeo tutorial narrado e artigo com prints de cada funcionalidade do seu app",
+        "link": "https://www.tabnews.com.br/diegoalexsander/pitch-auttickn-video-tutorial-narrado-e-artigo-com-prints-de-cada-funcionalidade-do-seu-app",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:37:49+00:00"
+      },
+      {
+        "titulo": "Como implementei 2FA por WhatsApp oficial com fallback automático para SMS (e os erros 422, 429 e 503 pelo caminho)",
+        "link": "https://www.tabnews.com.br/kallef/como-implementei-2fa-por-whatsapp-oficial-com-fallback-automatico-para-sms-e-os-erros-422-429-e-503-pelo-caminho",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:28:44+00:00"
+      },
+      {
+        "titulo": "OpenAI lança programa Voyager e o modelo GPT-Ada",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/openai-lanca-programa-voyager-e-o-modelo-gpt-ada",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:25:23+00:00"
+      },
+      {
+        "titulo": "Pitch: como montei um ranking de vinhos feito só de comparações",
+        "link": "https://www.tabnews.com.br/Advine/pitch-como-montei-um-ranking-de-vinhos-feito-so-de-comparacoes",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:16:58+00:00"
+      },
+      {
+        "titulo": "Pitch — Como testar se um ditado em inglês mudou o sentido do seu recado no Slack",
+        "link": "https://www.tabnews.com.br/RobertOwdi/pitch-como-testar-se-um-ditado-em-ingles-mudou-o-sentido-do-seu-recado-no-slack",
+        "fonte": "TabNews",
+        "data": "2026-12-21T17:10:28+00:00"
+      }
+    ],
+    "Ciência da Computação": [
+      {
+        "titulo": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "fonte": "Quanta (CS)",
+        "data": "2026-12-21T16:25:56+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jimmy Angelakos: Panel Discussion: Postgres On-Call Confessions at PGConf.EU 2026",
+        "link": "https://postgr.es/p/9Ib",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T16:19:00+00:00"
+      },
+      {
+        "titulo": "Umair Shahid: 3 Billion Dead Tuples: Why tiket.com Did Not Need to Replace Postgres",
+        "link": "https://postgr.es/p/9Ia",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T15:00:00+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: PostgreSQL could not extend file: No space left on device",
+        "link": "https://postgr.es/p/9I7",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T22:45:11+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.",
+        "link": "https://postgr.es/p/9I6",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T19:25:50+00:00"
+      },
+      {
+        "titulo": "Pavel Stehule: new extension pg_search_path_guard",
+        "link": "https://postgr.es/p/9I5",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T17:24:19+00:00"
+      },
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+        "link": "https://postgr.es/p/9I3",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T06:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "link": "https://latent.space/p/yc-ai/",
+        "fonte": "Latent Space",
+        "data": "2026-12-21T16:00:00+00:00"
+      },
+      {
+        "titulo": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+        "link": "https://tldr.tech/ai/2026-12-21",
+        "fonte": "TLDR AI",
+        "data": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Web Component (Datasette Advent Day 20)",
+        "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-20T22:50:17+00:00"
+      },
+      {
+        "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-19T23:56:01+00:00"
+      },
+      {
+        "titulo": "Quoting Maciej Cegłowski",
+        "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-19T21:53:24+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "2026 in review.",
+        "link": "https://lethain.com/2026-in-review/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-20T15:00:00+00:00"
+      },
+      {
+        "titulo": "Has evaluating engineering performance changed in 2026?",
+        "link": "https://lethain.com/eval-eng-perf-2026/",
+        "fonte": "Irrational Exuberance (Will Larson)",
+        "data": "2026-12-20T13:00:00+00:00"
+      }
+    ]
+  }
+}
