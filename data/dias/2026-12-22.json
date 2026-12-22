@@ -1,0 +1,178 @@
+{
+  "deep": {
+    "data": "2026-12-22",
+    "titulo": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "fonte": "Quanta (CS)",
+    "tema": "Ciência da Computação",
+    "resumo": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you…",
+    "minutos": null,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Pitch: o que aprendi construindo um agente que qualifica leads sem inventar resposta",
+        "link": "https://www.tabnews.com.br/alinedeolivgs/pitch-o-que-aprendi-construindo-um-agente-que-qualifica-leads-sem-inventar-resposta",
+        "fonte": "TabNews",
+        "data": "2026-12-22T15:54:40+00:00"
+      },
+      {
+        "titulo": "Cloudflare no padrão aceita RSA key transport mesmo com ML-KEM ativo: como checar e corrigir",
+        "link": "https://www.tabnews.com.br/cassiossantos/meu-site-usava-ml-kem-com-os-navegadores-e-ainda-aceitava-rsa-key-transport-como-achei-e-corrigi",
+        "fonte": "TabNews",
+        "data": "2026-12-22T15:13:01+00:00"
+      },
+      {
+        "titulo": "Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana",
+        "link": "https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana",
+        "fonte": "TabNews",
+        "data": "2026-12-22T15:04:49+00:00"
+      },
+      {
+        "titulo": "Como continuar aprendendo enquanto programo com IA",
+        "link": "https://www.tabnews.com.br/pedroven/como-continuar-aprendendo-enquanto-programo-com-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-22T14:55:06+00:00"
+      },
+      {
+        "titulo": "Pitch: criei o Kit Vendas no WhatsApp e estou em dúvida sobre o preço de R$ 29,90/ano",
+        "link": "https://www.tabnews.com.br/kitvendasnowhatsapp/pitch-criei-o-kit-vendas-no-whatsapp-e-estou-em-duvida-sobre-o-preco-de-r-29-90-ano",
+        "fonte": "TabNews",
+        "data": "2026-12-22T14:53:09+00:00"
+      },
+      {
+        "titulo": "2027 will be a pivotal year for Rust",
+        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "fonte": "Lobsters",
+        "data": "2026-12-22T14:51:38+00:00"
+      },
+      {
+        "titulo": "Dirigo: A fast and small Clojure HTTP request router engine",
+        "link": "https://www.alexvear.com/blog/dirigo/",
+        "fonte": "Lobsters",
+        "data": "2026-12-22T14:33:20+00:00"
+      },
+      {
+        "titulo": "iOS 27.3.1 fecha falha no backup do iPhone que pode ter sido explorada contra alvos específicos",
+        "link": "https://www.tabnews.com.br/hebertcisco/ios-27-3-1-fecha-falha-no-backup-do-iphone-que-pode-ter-sido-explorada-contra-alvos-especificos",
+        "fonte": "TabNews",
+        "data": "2026-12-22T14:28:36+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+        "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-22T15:35:03+00:00"
+      },
+      {
+        "titulo": "2026 was another great year for this blog",
+        "link": "https://seangoedecke.com/2026-wrapup/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-22T00:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Gabriele Bartolini: CNPG Recipe 29 - Controlling the lifetime of PostgreSQL client certificates in CloudNativePG 1.31",
+        "link": "https://postgr.es/p/9In",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-22T14:07:23+00:00"
+      },
+      {
+        "titulo": "Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer",
+        "link": "https://postgr.es/p/9Im",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-22T12:47:00+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: pg_fil: Sample Databases for PostgreSQL in 2026",
+        "link": "https://postgr.es/p/9Ic",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T22:05:00+00:00"
+      },
+      {
+        "titulo": "Jimmy Angelakos: Panel Discussion: Postgres On-Call Confessions at PGConf.EU 2026",
+        "link": "https://postgr.es/p/9Ib",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T16:19:00+00:00"
+      },
+      {
+        "titulo": "Specular: Push-Button Model Checking of Real-World Systems",
+        "link": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
+        "fonte": "Murat Demirbas (Metadata)",
+        "data": "2026-12-21T15:50:17+00:00"
+      },
+      {
+        "titulo": "Umair Shahid: 3 Billion Dead Tuples: Why tiket.com Did Not Need to Replace Postgres",
+        "link": "https://postgr.es/p/9Ia",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T15:00:00+00:00"
+      },
+      {
+        "titulo": "Luca Ferrari: Learn PostgreSQL - third edition",
+        "link": "https://postgr.es/p/9Io",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: PostgreSQL could not extend file: No space left on device",
+        "link": "https://postgr.es/p/9I7",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-20T22:45:11+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "fonte": "Latent Space",
+        "data": "2026-12-22T03:18:21+00:00"
+      },
+      {
+        "titulo": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+        "link": "https://tldr.tech/ai/2026-12-22",
+        "fonte": "TLDR AI",
+        "data": "2026-12-22T00:00:00+00:00"
+      },
+      {
+        "titulo": "Quoting Artificial Analysis",
+        "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-21T23:59:32+00:00"
+      },
+      {
+        "titulo": "Datasette Files (Datasette Advent Day 21)",
+        "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-21T20:27:51+00:00"
+      },
+      {
+        "titulo": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "fonte": "Latent Space",
+        "data": "2026-12-21T19:58:55+00:00"
+      },
+      {
+        "titulo": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "link": "https://latent.space/p/yc-ai/",
+        "fonte": "Latent Space",
+        "data": "2026-12-21T16:00:00+00:00"
+      },
+      {
+        "titulo": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+        "link": "https://tldr.tech/ai/2026-12-21",
+        "fonte": "TLDR AI",
+        "data": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Web Component (Datasette Advent Day 20)",
+        "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-20T22:50:17+00:00"
+      }
+    ]
+  }
+}

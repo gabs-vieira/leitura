@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-22",
+    "titulo": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "fonte": "Quanta (CS)",
+    "tema": "Ciência da Computação",
+    "resumo": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you…",
+    "minutos": null,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  {
     "data": "2026-12-21",
     "titulo": "Specular: Push-Button Model Checking of Real-World Systems",
     "link": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
