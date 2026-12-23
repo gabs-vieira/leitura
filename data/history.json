@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-23",
+    "titulo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "link": "https://latent.space/p/openai-agentic-modes/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its…",
+    "minutos": 7,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  {
     "data": "2026-12-22",
     "titulo": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
     "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",

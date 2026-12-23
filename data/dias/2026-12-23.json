@@ -1,0 +1,192 @@
+{
+  "deep": {
+    "data": "2026-12-23",
+    "titulo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "link": "https://latent.space/p/openai-agentic-modes/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its…",
+    "minutos": 7,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Wikimile: Street around you hides Wikipedia cards",
+        "link": "https://wikimile.com",
+        "fonte": "Lobsters",
+        "data": "2026-12-23T16:00:05+00:00"
+      },
+      {
+        "titulo": "Fiz uma alternativa open source e local às ferramentas pagas de cortes com IA",
+        "link": "https://www.tabnews.com.br/progsemfronteiras/fiz-uma-alternativa-open-source-e-local-as-ferramentas-pagas-de-cortes-com-ia",
+        "fonte": "TabNews",
+        "data": "2026-12-23T15:57:48+00:00"
+      },
+      {
+        "titulo": "Pitch: como fazer um PDF caber em 2 MB sem chutar a qualidade",
+        "link": "https://www.tabnews.com.br/Imgnetic/como-fazer-um-pdf-caber-em-2-mb-sem-chutar-a-qualidade",
+        "fonte": "TabNews",
+        "data": "2026-12-23T15:55:11+00:00"
+      },
+      {
+        "titulo": "Apresentando o Enxamecast, streaming de vídeo por torrent feito em Rust",
+        "link": "https://www.tabnews.com.br/kadu2023/apresentando-o-enxamecast-streaming-de-video-por-torrent-feito-em-rust",
+        "fonte": "TabNews",
+        "data": "2026-12-23T15:19:19+00:00"
+      },
+      {
+        "titulo": "Como organizei um ebook com IA sem pedir o texto inteiro de uma vez (prompts que usei)",
+        "link": "https://www.tabnews.com.br/iaproductacademy/como-organizei-um-ebook-com-ia-sem-pedir-o-texto-inteiro-de-uma-vez-prompts-que-usei",
+        "fonte": "TabNews",
+        "data": "2026-12-23T15:14:23+00:00"
+      },
+      {
+        "titulo": "Pitch: Último Aceso, um jogo de navegador em que 64 entram e sobra um",
+        "link": "https://www.tabnews.com.br/guguinh7/pitch-ultimo-aceso-um-jogo-de-navegador-em-que-64-entram-e-sobra-um",
+        "fonte": "TabNews",
+        "data": "2026-12-23T15:12:19+00:00"
+      },
+      {
+        "titulo": "Um comentário corrigiu meu vigia: hash, debounce e script na frente do agente",
+        "link": "https://www.tabnews.com.br/GabrielBranquinho/um-comentario-corrigiu-meu-vigia-hash-debounce-e-script-na-frente-do-agente",
+        "fonte": "TabNews",
+        "data": "2026-12-23T14:52:52+00:00"
+      },
+      {
+        "titulo": "Please just email me security reports",
+        "link": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+        "fonte": "Lobsters",
+        "data": "2026-12-23T14:38:59+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jan Karremans: PostgreSQL is the community",
+        "link": "https://postgr.es/p/9Iv",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T15:02:08+00:00"
+      },
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 50 & 51",
+        "link": "https://postgr.es/p/9It",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T13:40:42+00:00"
+      },
+      {
+        "titulo": "Radim Marek: What PostgreSQL has to say about 2027",
+        "link": "https://postgr.es/p/9Is",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T08:00:39+00:00"
+      },
+      {
+        "titulo": "Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice",
+        "link": "https://postgr.es/p/9Ir",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T05:51:00+00:00"
+      },
+      {
+        "titulo": "Regina Obe: PostGIS Patch Releases",
+        "link": "https://postgr.es/p/9Iu",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titulo": "Ridam Agrawal: How to test a database backup: 17 of 27 failed",
+        "link": "https://postgr.es/p/9Ip",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titulo": "Ridam Agrawal: How to test tenant isolation: 43 tries, two shops",
+        "link": "https://postgr.es/p/9Iq",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titulo": "Gabriele Bartolini: CNPG Recipe 29 - Controlling the lifetime of PostgreSQL client certificates in CloudNativePG 1.31",
+        "link": "https://postgr.es/p/9In",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-22T14:07:23+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "The Pragmatic Engineer in 2026",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-23T13:02:41+00:00"
+      },
+      {
+        "titulo": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+        "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-22T15:35:03+00:00"
+      },
+      {
+        "titulo": "2026 was another great year for this blog",
+        "link": "https://seangoedecke.com/2026-wrapup/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-22T00:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Boris Cherny",
+        "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-23T10:29:47+00:00"
+      },
+      {
+        "titulo": "[AINews] The $100M market for your company's data",
+        "link": "https://latent.space/p/ainews-openhands-micro1/",
+        "fonte": "Latent Space",
+        "data": "2026-12-23T07:44:11+00:00"
+      },
+      {
+        "titulo": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+        "link": "https://tldr.tech/ai/2026-12-23",
+        "fonte": "TLDR AI",
+        "data": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titulo": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-22T23:58:27+00:00"
+      },
+      {
+        "titulo": "datasette-export-database 0.3a3",
+        "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-22T23:57:20+00:00"
+      },
+      {
+        "titulo": "llm-anthropic 0.32",
+        "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-22T23:53:09+00:00"
+      },
+      {
+        "titulo": "asgi-gzip 0.4",
+        "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-22T23:49:26+00:00"
+      },
+      {
+        "titulo": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "fonte": "Latent Space",
+        "data": "2026-12-22T03:18:21+00:00"
+      }
+    ],
+    "Ciência da Computação": [
+      {
+        "titulo": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "fonte": "Quanta (CS)",
+        "data": "2026-12-21T16:25:56+00:00"
+      }
+    ]
+  }
+}
