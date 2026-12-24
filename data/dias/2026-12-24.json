@@ -1,0 +1,164 @@
+{
+  "deep": {
+    "data": "2026-12-24",
+    "titulo": "The Pragmatic Engineer in 2026",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "fonte": "The Pragmatic Engineer",
+    "tema": "Carreira",
+    "resumo": "It’s hard to believe that 2026 is soon to be consigned to the history books – what a year it’s been! Looking back, one encounter at the start of the year set the scene for what followed. Early January, I had dinner in…",
+    "minutos": 13,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste",
+        "link": "https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste",
+        "fonte": "TabNews",
+        "data": "2026-12-24T15:52:47+00:00"
+      },
+      {
+        "titulo": "Happy Holidays to you and all of your folks",
+        "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+        "fonte": "Lobsters",
+        "data": "2026-12-24T15:44:49+00:00"
+      },
+      {
+        "titulo": "Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos",
+        "fonte": "TabNews",
+        "data": "2026-12-24T15:30:45+00:00"
+      },
+      {
+        "titulo": "Announcing Rust 1.101.0",
+        "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "fonte": "Lobsters",
+        "data": "2026-12-24T15:13:31+00:00"
+      },
+      {
+        "titulo": "O código que a IA gera está certo. O problema é que ninguém revisou a arquitetura.",
+        "link": "https://www.tabnews.com.br/MarceloCruzIA/o-codigo-que-a-ia-gera-esta-certo-o-problema-e-que-ninguem-revisou-a-arquitetura",
+        "fonte": "TabNews",
+        "data": "2026-12-24T15:04:59+00:00"
+      },
+      {
+        "titulo": "1 ano construindo um agente de vendas que origina R$ 15 milhões por mês sozinho: o que eu aprendi",
+        "link": "https://www.tabnews.com.br/beerandcode/1-ano-construindo-um-agente-de-vendas-que-origina-r-15-milhoes-por-mes-sozinho-o-que-eu-aprendi",
+        "fonte": "TabNews",
+        "data": "2026-12-24T15:03:58+00:00"
+      },
+      {
+        "titulo": "Criador do Claude Code afirma que estamos entrando na “singularidade do software”",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/criador-do-claude-code-afirma-que-estamos-entrando-na-singularidade-do-software",
+        "fonte": "TabNews",
+        "data": "2026-12-24T15:00:45+00:00"
+      },
+      {
+        "titulo": "Pitch: mysimql, um simulador de MySQL para estudar SQL no navegador",
+        "link": "https://www.tabnews.com.br/gsrbr/pitch-mysimql-um-simulador-de-mysql-para-estudar-sql-no-navegador",
+        "fonte": "TabNews",
+        "data": "2026-12-24T14:38:30+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "semab tariq: PostgreSQL 14 to 18: What Teams Asked Us",
+        "link": "https://postgr.es/p/9IB",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T15:00:00+00:00"
+      },
+      {
+        "titulo": "Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear",
+        "link": "https://postgr.es/p/9Iz",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row",
+        "link": "https://postgr.es/p/9Iy",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Guy Drori: DATEDIFF in PostgreSQL: why the converted code is one day off",
+        "link": "https://postgr.es/p/9Ix",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
+        "link": "https://postgr.es/p/9IA",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T00:00:00+00:00"
+      },
+      {
+        "titulo": "Jan Karremans: PostgreSQL is the community",
+        "link": "https://postgr.es/p/9Iv",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T15:02:08+00:00"
+      },
+      {
+        "titulo": "Cornelia Biacsics: Contributions for week 50 & 51",
+        "link": "https://postgr.es/p/9It",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T13:40:42+00:00"
+      },
+      {
+        "titulo": "Radim Marek: What PostgreSQL has to say about 2027",
+        "link": "https://postgr.es/p/9Is",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-23T08:00:39+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+        "link": "https://latent.space/p/ainews-agent-oversight/",
+        "fonte": "Latent Space",
+        "data": "2026-12-24T08:09:05+00:00"
+      },
+      {
+        "titulo": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+        "link": "https://tldr.tech/ai/2026-12-24",
+        "fonte": "TLDR AI",
+        "data": "2026-12-24T00:00:00+00:00"
+      },
+      {
+        "titulo": "Datasette Edit (Datasette Advent Day 23)",
+        "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-23T23:55:15+00:00"
+      },
+      {
+        "titulo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "link": "https://latent.space/p/openai-agentic-modes/",
+        "fonte": "Latent Space",
+        "data": "2026-12-23T15:00:00+00:00"
+      },
+      {
+        "titulo": "Quoting Boris Cherny",
+        "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-23T10:29:47+00:00"
+      },
+      {
+        "titulo": "[AINews] The $100M market for your company's data",
+        "link": "https://latent.space/p/ainews-openhands-micro1/",
+        "fonte": "Latent Space",
+        "data": "2026-12-23T07:44:11+00:00"
+      },
+      {
+        "titulo": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+        "link": "https://tldr.tech/ai/2026-12-23",
+        "fonte": "TLDR AI",
+        "data": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titulo": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-22T23:58:27+00:00"
+      }
+    ]
+  }
+}
