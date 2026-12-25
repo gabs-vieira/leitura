@@ -1,0 +1,158 @@
+{
+  "deep": {
+    "data": "2026-12-25",
+    "titulo": "The Different Database Shapes and Why They Exist",
+    "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+    "fonte": "ByteByteGo",
+    "tema": "Backend",
+    "resumo": "Let’s say you run a music app with 10 million playlists. When a listener opens a playlist, you need to show the songs in the order they chose. To serve this requirement, you could store each playlist as an ordered list…",
+    "minutos": 11,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  "news": {
+    "IA": [
+      {
+        "titulo": "Pelican brass band Christmas carols",
+        "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-25T15:45:33+00:00"
+      },
+      {
+        "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-25T11:31:54+00:00"
+      },
+      {
+        "titulo": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+        "link": "https://tldr.tech/ai/2026-12-25",
+        "fonte": "TLDR AI",
+        "data": "2026-12-25T00:00:00+00:00"
+      },
+      {
+        "titulo": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-24T22:58:15+00:00"
+      },
+      {
+        "titulo": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "link": "https://latent.space/p/greptile/",
+        "fonte": "Latent Space",
+        "data": "2026-12-24T19:22:22+00:00"
+      },
+      {
+        "titulo": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+        "link": "https://latent.space/p/ainews-agent-oversight/",
+        "fonte": "Latent Space",
+        "data": "2026-12-24T08:09:05+00:00"
+      },
+      {
+        "titulo": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+        "link": "https://tldr.tech/ai/2026-12-24",
+        "fonte": "TLDR AI",
+        "data": "2026-12-24T00:00:00+00:00"
+      },
+      {
+        "titulo": "Datasette Edit (Datasette Advent Day 23)",
+        "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-23T23:55:15+00:00"
+      }
+    ],
+    "Backend": [
+      {
+        "titulo": "The Grug Brained AI-Developer: An LLM appendix",
+        "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "fonte": "Lobsters",
+        "data": "2026-12-25T15:10:08+00:00"
+      },
+      {
+        "titulo": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+        "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+        "fonte": "Lobsters",
+        "data": "2026-12-25T15:02:41+00:00"
+      },
+      {
+        "titulo": "Autenticado não é autorizado",
+        "link": "https://www.tabnews.com.br/lucaskaminski/autenticado-nao-e-autorizado",
+        "fonte": "TabNews",
+        "data": "2026-12-25T15:00:29+00:00"
+      },
+      {
+        "titulo": "Pitch: Fiz um leitor de EPUB e um livro de 130 KB derrubava ele",
+        "link": "https://www.tabnews.com.br/pmota/fiz-um-leitor-de-epub-e-um-livro-de-130-kb-derrubava-ele",
+        "fonte": "TabNews",
+        "data": "2026-12-25T14:28:12+00:00"
+      },
+      {
+        "titulo": "Pitch: Lancei o FinSync: controle financeiro gratuito para casais com Next.js, Supabase RLS e leitura de Pix em 3 camadas (Gemini + Claude + OCR local)",
+        "link": "https://www.tabnews.com.br/finsync/lancei-o-finsync-controle-financeiro-gratuito-para-casais-com-next-js-supabase-rls-e-leitura-de-pix-em-3-camadas-gemini-claude-ocr-local",
+        "fonte": "TabNews",
+        "data": "2026-12-25T14:23:13+00:00"
+      },
+      {
+        "titulo": "Pitch: Orare, meu primeiro app Android (e troco testes)",
+        "link": "https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes",
+        "fonte": "TabNews",
+        "data": "2026-12-25T14:22:54+00:00"
+      },
+      {
+        "titulo": "Pitch: Gestor 2.0 — Hub gratuito de Ciclo de Estudos, Pomodoro, Jejum Intermitente, Hábitos e Finanças (Web + Android)",
+        "link": "https://www.tabnews.com.br/lcasarin1/pitch-gestor-2-0-hub-gratuito-de-ciclo-de-estudos-pomodoro-jejum-intermitente-habitos-e-financas-web-android",
+        "fonte": "TabNews",
+        "data": "2026-12-25T14:09:46+00:00"
+      },
+      {
+        "titulo": "PaperCut NG/MF está sendo atacado com cadeias de exploit geradas por IA, e a correção só sai na noite de 28 de dezembro",
+        "link": "https://www.tabnews.com.br/hebertcisco/papercut-ng-mf-esta-sendo-atacado-com-cadeias-de-exploit-geradas-por-ia-e-a-correcao-so-sai-na-noite-de-28-de-dezembro",
+        "fonte": "TabNews",
+        "data": "2026-12-25T13:57:16+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Chris Travers: Understanding Superuser in PostgreSQL",
+        "link": "https://postgr.es/p/9IE",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-25T15:00:00+00:00"
+      },
+      {
+        "titulo": "REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement",
+        "link": "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html",
+        "fonte": "Murat Demirbas (Metadata)",
+        "data": "2026-12-24T21:34:13+00:00"
+      },
+      {
+        "titulo": "semab tariq: PostgreSQL 14 to 18: What Teams Asked Us",
+        "link": "https://postgr.es/p/9IB",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T15:00:00+00:00"
+      },
+      {
+        "titulo": "Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear",
+        "link": "https://postgr.es/p/9Iz",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row",
+        "link": "https://postgr.es/p/9Iy",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Guy Drori: DATEDIFF in PostgreSQL: why the converted code is one day off",
+        "link": "https://postgr.es/p/9Ix",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T07:45:05+00:00"
+      },
+      {
+        "titulo": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
+        "link": "https://postgr.es/p/9IA",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-24T00:00:00+00:00"
+      }
+    ]
+  }
+}
