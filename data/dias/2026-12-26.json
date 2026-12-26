@@ -1,0 +1,134 @@
+{
+  "deep": {
+    "data": "2026-12-26",
+    "titulo": "REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement",
+    "link": "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html",
+    "fonte": "Murat Demirbas (Metadata)",
+    "tema": "Databases",
+    "resumo": "Distributed systems are very tricky (as if you didn't notice already). They are hard to get right because of complex bugs, sometimes Heisenbugs, that hide in rare message orderings, crashes, and concurrent threads.…",
+    "minutos": 8,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Site de conteúdo estático: página de categoria desde o começo ou só depois?",
+        "link": "https://www.tabnews.com.br/NykkoIA/site-de-conteudo-estatico-pagina-de-categoria-desde-o-comeco-ou-so-depois",
+        "fonte": "TabNews",
+        "data": "2026-12-26T15:17:47+00:00"
+      },
+      {
+        "titulo": "Glibc cbrt is not monotonic",
+        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+        "fonte": "Lobsters",
+        "data": "2026-12-26T15:02:29+00:00"
+      },
+      {
+        "titulo": "Pitch: lemos os termos de 6.631 programas de afiliados e o parser achou que R$ 43,20 eram US$ 43,20",
+        "link": "https://www.tabnews.com.br/BestAffiliatePrograms/pitch-lemos-os-termos-de-6-631-programas-de-afiliados-e-o-parser-achou-que-r-43-20-eram-us-43-20",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:58:49+00:00"
+      },
+      {
+        "titulo": "Brasil debate fiscalização de grandes plataformas",
+        "link": "https://www.tabnews.com.br/jabuticaba404/brasil-debate-fiscalizacao-de-grandes-plataformas",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:55:18+00:00"
+      },
+      {
+        "titulo": "Android facilita compartilhar arquivos por aproximação",
+        "link": "https://www.tabnews.com.br/jabuticaba404/android-facilita-compartilhar-arquivos-por-aproximacao",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:55:08+00:00"
+      },
+      {
+        "titulo": "Amazon testa robôs de entrega que sobem degraus",
+        "link": "https://www.tabnews.com.br/jabuticaba404/amazon-testa-robos-de-entrega-que-sobem-degraus",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:54:58+00:00"
+      },
+      {
+        "titulo": "Android ganha controles de áudio via Auracast",
+        "link": "https://www.tabnews.com.br/jabuticaba404/android-ganha-controles-de-audio-via-auracast",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:54:46+00:00"
+      },
+      {
+        "titulo": "Pitch: PDFaha, ferramentas de PDF gratuitas que rodam no navegador",
+        "link": "https://www.tabnews.com.br/pdfaha/pitch-pdfaha-ferramentas-de-pdf-que-rodam-no-navegador-sem-enviar-o-arquivo",
+        "fonte": "TabNews",
+        "data": "2026-12-26T14:45:51+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Artur Ścigajło: Two Requests, One Enrollment: Prevent Duplicate Inserts in PostgreSQL with ON CONFLICT",
+        "link": "https://postgr.es/p/9IL",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-26T11:34:31+00:00"
+      },
+      {
+        "titulo": "Kiran Sabne: Supabase RLS Performance: IN vs ANY(ARRAY) at 10M Rows",
+        "link": "https://postgr.es/p/9IK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-26T00:00:00+00:00"
+      },
+      {
+        "titulo": "Chris Travers: Understanding Superuser in PostgreSQL",
+        "link": "https://postgr.es/p/9IE",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-25T15:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Sholto Douglas, Anthropic",
+        "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-26T05:10:47+00:00"
+      },
+      {
+        "titulo": "2026 Year in Review",
+        "link": "https://eugeneyan.com/writing/2026-review",
+        "fonte": "Eugene Yan",
+        "data": "2026-12-26T00:00:00+00:00"
+      },
+      {
+        "titulo": "Pelican brass band Christmas carols",
+        "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-25T15:45:33+00:00"
+      },
+      {
+        "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-25T11:31:54+00:00"
+      },
+      {
+        "titulo": "datasette-sparklines 0.1",
+        "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-25T08:57:27+00:00"
+      },
+      {
+        "titulo": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+        "link": "https://tldr.tech/ai/2026-12-25",
+        "fonte": "TLDR AI",
+        "data": "2026-12-25T00:00:00+00:00"
+      },
+      {
+        "titulo": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-24T22:58:15+00:00"
+      },
+      {
+        "titulo": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "link": "https://latent.space/p/greptile/",
+        "fonte": "Latent Space",
+        "data": "2026-12-24T19:22:22+00:00"
+      }
+    ]
+  }
+}

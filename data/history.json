@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-26",
+    "titulo": "REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement",
+    "link": "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html",
+    "fonte": "Murat Demirbas (Metadata)",
+    "tema": "Databases",
+    "resumo": "Distributed systems are very tricky (as if you didn't notice already). They are hard to get right because of complex bugs, sometimes Heisenbugs, that hide in rare message orderings, crashes, and concurrent threads.…",
+    "minutos": 8,
+    "pergunta": "O que isso muda (ou confirma) no que você já sabia sobre o assunto?"
+  },
+  {
     "data": "2026-12-25",
     "titulo": "The Different Database Shapes and Why They Exist",
     "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
