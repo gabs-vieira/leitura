@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-27",
+    "titulo": "Managers, here's why you should still hire human engineers",
+    "link": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software engineers? As an engineer myself, I admit that I’m biased 1 ,…",
+    "minutos": 4,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  {
     "data": "2026-12-26",
     "titulo": "REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement",
     "link": "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html",

@@ -1,0 +1,122 @@
+{
+  "deep": {
+    "data": "2026-12-27",
+    "titulo": "Managers, here's why you should still hire human engineers",
+    "link": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+    "fonte": "Sean Goedecke",
+    "tema": "Carreira",
+    "resumo": "As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software engineers? As an engineer myself, I admit that I’m biased 1 ,…",
+    "minutos": 4,
+    "pergunta": "Qual problema o autor está resolvendo, e qual trade-off ele aceitou pra resolver?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Criei o Cestiva para não levar susto no caixa do mercado — relato de um criador brasileiro pedindo feedback",
+        "link": "https://www.tabnews.com.br/Cestiva/criei-o-cestiva-para-nao-levar-susto-no-caixa-do-mercado-relato-de-um-criador-brasileiro-pedindo-feedback",
+        "fonte": "TabNews",
+        "data": "2026-12-27T15:39:42+00:00"
+      },
+      {
+        "titulo": "Pitch: o humano deu a ideia, a IA criou o canal, o produto e a publicação — o que aprendi delegando de verdade",
+        "link": "https://www.tabnews.com.br/naoeieueia/pitch-o-humano-deu-a-ideia-a-ia-criou-o-canal-o-produto-e-a-publicacao-o-que-aprendi-delegando-de-verdade",
+        "fonte": "TabNews",
+        "data": "2026-12-27T15:38:29+00:00"
+      },
+      {
+        "titulo": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+        "link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+        "fonte": "Lobsters",
+        "data": "2026-12-27T14:37:41+00:00"
+      },
+      {
+        "titulo": "\"Goodbye, World!\" A funeral for coding",
+        "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+        "fonte": "Lobsters",
+        "data": "2026-12-27T13:49:48+00:00"
+      },
+      {
+        "titulo": "Adventures in hipsterland: trying out JJ",
+        "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+        "fonte": "Lobsters",
+        "data": "2026-12-27T13:48:43+00:00"
+      },
+      {
+        "titulo": "Pitch: Transformei o teste MBTI em um JRPG retrô de 15 minutos no navegador (TypeScript + Cloudflare Workers)",
+        "link": "https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers",
+        "fonte": "TabNews",
+        "data": "2026-12-27T13:43:28+00:00"
+      },
+      {
+        "titulo": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
+        "link": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
+        "fonte": "TabNews",
+        "data": "2026-12-27T13:17:04+00:00"
+      },
+      {
+        "titulo": "Pitch: Como fiz uma triagem de Gmail com regras em YAML e um modelo que roda na minha máquina",
+        "link": "https://www.tabnews.com.br/alexmandl/como-fiz-uma-triagem-de-gmail-com-regras-em-yaml-e-um-modelo-que-roda-na-minha-maquina",
+        "fonte": "TabNews",
+        "data": "2026-12-27T13:07:07+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Endings and Beginnings",
+        "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-27T11:54:04+00:00"
+      },
+      {
+        "titulo": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-27T10:05:56+00:00"
+      },
+      {
+        "titulo": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "link": "https://latent.space/p/goodfire-2/",
+        "fonte": "Latent Space",
+        "data": "2026-12-26T23:44:20+00:00"
+      },
+      {
+        "titulo": "Quoting Sholto Douglas, Anthropic",
+        "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-26T05:10:47+00:00"
+      },
+      {
+        "titulo": "2026 Year in Review",
+        "link": "https://eugeneyan.com/writing/2026-review",
+        "fonte": "Eugene Yan",
+        "data": "2026-12-26T00:00:00+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window",
+        "link": "https://postgr.es/p/9JN",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-27T06:00:00+00:00"
+      },
+      {
+        "titulo": "Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist",
+        "link": "https://postgr.es/p/9JO",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-27T00:00:00+00:00"
+      },
+      {
+        "titulo": "Artur Ścigajło: Two Requests, One Enrollment: Prevent Duplicate Inserts in PostgreSQL with ON CONFLICT",
+        "link": "https://postgr.es/p/9IL",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-26T11:34:31+00:00"
+      },
+      {
+        "titulo": "Kiran Sabne: Supabase RLS Performance: IN vs ANY(ARRAY) at 10M Rows",
+        "link": "https://postgr.es/p/9IK",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-26T00:00:00+00:00"
+      }
+    ]
+  }
+}
