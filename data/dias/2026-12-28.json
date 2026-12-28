@@ -1,0 +1,142 @@
+{
+  "deep": {
+    "data": "2026-12-28",
+    "titulo": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "link": "https://latent.space/p/ai-media-2026/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "One of the viral music hits of 2026 was an AI-generated song. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated. And Netflix spent a reported $587 million acquiring an AI…",
+    "minutos": 7,
+    "pergunta": "Explique a ideia central em 3 frases, como se fosse pra um colega júnior."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "[Pitch] Obrigado pelas 5 estrelas no LuwiCheats! ⭐",
+        "link": "https://www.tabnews.com.br/lucasgab2230/pitch-obrigado-pelas-5-estrelas-no-luwicheats",
+        "fonte": "TabNews",
+        "data": "2026-12-28T19:32:14+00:00"
+      },
+      {
+        "titulo": "SQLite with synchronous=NORMAL, without losing data",
+        "link": "https://obeli.sk/blog/group-fsync/",
+        "fonte": "Lobsters",
+        "data": "2026-12-28T19:31:29+00:00"
+      },
+      {
+        "titulo": "[PITCH] Três ferramentas para resolver problemas reais de planilhas, sem mensalidade e com preço livre",
+        "link": "https://www.tabnews.com.br/aureliowozhiak/pitch-tres-ferramentas-para-resolver-problemas-reais-de-planilhas-sem-mensalidade-e-com-preco-livre",
+        "fonte": "TabNews",
+        "data": "2026-12-28T19:13:49+00:00"
+      },
+      {
+        "titulo": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "fonte": "InfoQ",
+        "data": "2026-12-28T19:00:00+00:00"
+      },
+      {
+        "titulo": "[Pitch] Recebi uma sugestão no TabNews, implementei no mesmo dia e lancei treino de entrevistas no meu projeto open-source",
+        "link": "https://www.tabnews.com.br/lucasgab2230/pitch-recebi-uma-sugestao-no-tabnews-implementei-no-mesmo-dia-e-lancei-treino-de-entrevistas-no-meu-projeto-open-source",
+        "fonte": "TabNews",
+        "data": "2026-12-28T18:54:08+00:00"
+      },
+      {
+        "titulo": "Relato, dev jr!",
+        "link": "https://www.tabnews.com.br/Denver/relato-dev-jr",
+        "fonte": "TabNews",
+        "data": "2026-12-28T18:47:31+00:00"
+      },
+      {
+        "titulo": "Microsoft prepara driver nativo que pode deixar SSDs NVMe até 34% mais rápidos no Windows 11",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/microsoft-prepara-driver-nativo-que-pode-deixar-ssds-nvme-ate-34-por-cento-mais-rapidos-no-windows-11",
+        "fonte": "TabNews",
+        "data": "2026-12-28T18:30:45+00:00"
+      },
+      {
+        "titulo": "Pitch: Entrelinhas e Sondar, dois apps open source em Rust (e uma dúvida sobre IA local)",
+        "link": "https://www.tabnews.com.br/LuisHSJ/pitch-entrelinhas-e-sondar-dois-apps-open-source-em-rust-e-uma-duvida-sobre-ia-local",
+        "fonte": "TabNews",
+        "data": "2026-12-28T18:05:01+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Jobin Augustine: Logical Failover Slots for Subscriptions a PostgreSQL-Part1-Built-in Features",
+        "link": "https://postgr.es/p/9JU",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T15:16:45+00:00"
+      },
+      {
+        "titulo": "SHRIDHAR KHANAL: Why statement_timeout Can’t Stop a Query Stuck in ClientWrite",
+        "link": "https://postgr.es/p/9JT",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T15:00:00+00:00"
+      },
+      {
+        "titulo": "Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure",
+        "link": "https://postgr.es/p/9JR",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T00:00:00+00:00"
+      },
+      {
+        "titulo": "Chris van Eijk: cannot execute INSERT in a read-only transaction: causes",
+        "link": "https://postgr.es/p/9JQ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-27T23:00:12+00:00"
+      },
+      {
+        "titulo": "Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window",
+        "link": "https://postgr.es/p/9JN",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-27T06:00:00+00:00"
+      },
+      {
+        "titulo": "Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist",
+        "link": "https://postgr.es/p/9JO",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-27T00:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+        "link": "https://tldr.tech/ai/2026-12-28",
+        "fonte": "TLDR AI",
+        "data": "2026-12-28T00:00:00+00:00"
+      },
+      {
+        "titulo": "Publishing Git repos with a static site generator",
+        "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-27T12:25:25+00:00"
+      },
+      {
+        "titulo": "Endings and Beginnings",
+        "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-27T11:54:04+00:00"
+      },
+      {
+        "titulo": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-27T10:05:56+00:00"
+      },
+      {
+        "titulo": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "link": "https://latent.space/p/goodfire-2/",
+        "fonte": "Latent Space",
+        "data": "2026-12-26T23:44:20+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Managers, here's why you should still hire human engineers",
+        "link": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+        "fonte": "Sean Goedecke",
+        "data": "2026-12-27T00:00:00+00:00"
+      }
+    ]
+  }
+}
