@@ -1,0 +1,140 @@
+{
+  "deep": {
+    "data": "2026-12-29",
+    "titulo": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "fonte": "The Pragmatic Engineer",
+    "tema": "Carreira",
+    "resumo": "Before we start: the lineup for The Pragmatic Engineer Summit is 95% complete. Newly confirmed speakers include Nicole Forsgren (lead author of DORA, SPACE and Accelerate, previously on the podcast ), Theo Browne (the…",
+    "minutos": 24,
+    "pergunta": "Onde isso apareceria no código que você mantém hoje? O que mudaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Defining slop",
+        "link": "https://lpar.ATH0.com/posts/2026/12/defining-slop/",
+        "fonte": "Lobsters",
+        "data": "2026-12-29T16:52:44+00:00"
+      },
+      {
+        "titulo": "Transformei meu celular Android num painel de atalhos para o Mac",
+        "link": "https://www.tabnews.com.br/gpaiva/transformei-meu-celular-android-num-painel-de-atalhos-para-o-mac",
+        "fonte": "TabNews",
+        "data": "2026-12-29T16:49:01+00:00"
+      },
+      {
+        "titulo": "The rising threat of destructive embedded wiper malware against critical infrastructure",
+        "link": "https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760",
+        "fonte": "Lobsters",
+        "data": "2026-12-29T16:46:41+00:00"
+      },
+      {
+        "titulo": "4 armadilhas silenciosas ao processar cadeias de opções dos EUA em Python",
+        "link": "https://www.tabnews.com.br/TangKengZai/4-armadilhas-silenciosas-ao-processar-cadeias-de-opcoes-dos-eua-em-python",
+        "fonte": "TabNews",
+        "data": "2026-12-29T15:39:59+00:00"
+      },
+      {
+        "titulo": "PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro",
+        "link": "https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro",
+        "fonte": "TabNews",
+        "data": "2026-12-29T15:36:46+00:00"
+      },
+      {
+        "titulo": "The next wave of software innovation will come from removing layers",
+        "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+        "fonte": "Lobsters",
+        "data": "2026-12-29T15:20:08+00:00"
+      },
+      {
+        "titulo": "Pitch: era pra ser um escritório quieto, agora tem uma cidade embaixo do bueiro",
+        "link": "https://www.tabnews.com.br/banju/pitch-era-pra-ser-um-escritorio-quieto-agora-tem-uma-cidade-embaixo-do-bueiro",
+        "fonte": "TabNews",
+        "data": "2026-12-29T15:08:11+00:00"
+      },
+      {
+        "titulo": "Pitch: Como parei de duplicar regras entre Claude Code, Codex CLI e Cursor (e cortei 83% do contexto de boot com router local <1ms)",
+        "link": "https://www.tabnews.com.br/0x571/como-parei-de-duplicar-regras-entre-claude-code-codex-cli-e-cursor-e-cortei-83-por-cento-do-contexto-de-boot-com-router-local-1ms",
+        "fonte": "TabNews",
+        "data": "2026-12-29T14:57:49+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table",
+        "link": "https://postgr.es/p/9J_",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T12:11:21+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it [VIDEO]",
+        "link": "https://postgr.es/p/9K0",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T08:00:00+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers",
+        "link": "https://postgr.es/p/9JZ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T06:20:00+00:00"
+      },
+      {
+        "titulo": "Mark Wong: Sizing an OLTP TPC-E-like workload, Part 2",
+        "link": "https://postgr.es/p/9JY",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T05:35:52+00:00"
+      },
+      {
+        "titulo": "Dinesh Kumar: Secure PostgreSQL against brute-force attacks with pgCurfew",
+        "link": "https://postgr.es/p/9J-",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T00:00:00+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
+        "link": "https://postgr.es/p/9JV",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T20:07:00+00:00"
+      },
+      {
+        "titulo": "Jobin Augustine: Logical Failover Slots for Subscriptions a PostgreSQL-Part1-Built-in Features",
+        "link": "https://postgr.es/p/9JU",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T15:16:45+00:00"
+      },
+      {
+        "titulo": "SHRIDHAR KHANAL: Why statement_timeout Can’t Stop a Query Stuck in ClientWrite",
+        "link": "https://postgr.es/p/9JT",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-28T15:00:00+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "link": "https://latent.space/p/ainews-declaude/",
+        "fonte": "Latent Space",
+        "data": "2026-12-29T06:27:20+00:00"
+      },
+      {
+        "titulo": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+        "link": "https://tldr.tech/ai/2026-12-29",
+        "fonte": "TLDR AI",
+        "data": "2026-12-29T00:00:00+00:00"
+      },
+      {
+        "titulo": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+        "link": "https://latent.space/p/ai-media-2026/",
+        "fonte": "Latent Space",
+        "data": "2026-12-28T15:00:00+00:00"
+      },
+      {
+        "titulo": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+        "link": "https://tldr.tech/ai/2026-12-28",
+        "fonte": "TLDR AI",
+        "data": "2026-12-28T00:00:00+00:00"
+      }
+    ]
+  }
+}
