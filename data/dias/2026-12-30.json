@@ -1,0 +1,172 @@
+{
+  "deep": {
+    "data": "2026-12-30",
+    "titulo": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+    "link": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "fonte": "ByteByteGo",
+    "tema": "Backend",
+    "resumo": "Build with Gemini in Google Antigravity. (Sponsored) Google Antigravity is made for how you actually ship software now. Built with Google’s frontier Gemini models, it lets you direct autonomous agents to plan changes,…",
+    "minutos": 12,
+    "pergunta": "Qual afirmação do texto você mais duvida? Que evidência a sustentaria ou derrubaria?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "Construí um conversor de PDFs científicos em 2 colunas para Kindle, reMarkable, Obsidian e Anki (e matei o plano de assinatura)",
+        "link": "https://www.tabnews.com.br/paperbuilder/construi-um-conversor-de-pdfs-cientificos-em-2-colunas-para-kindle-remarkable-obsidian-e-anki-e-matei-o-plano-de-assinatura",
+        "fonte": "TabNews",
+        "data": "2026-12-30T19:41:52+00:00"
+      },
+      {
+        "titulo": "Como comparei renda e bens declarados sem misturar as duas medidas",
+        "link": "https://www.tabnews.com.br/ABG/como-comparei-renda-e-bens-declarados-sem-misturar-as-duas-medidas",
+        "fonte": "TabNews",
+        "data": "2026-12-30T19:36:06+00:00"
+      },
+      {
+        "titulo": "Pitch: fiz uma lista de tarefas que vira um RPG e procuro testers",
+        "link": "https://www.tabnews.com.br/strickkkkkk/pitch-fiz-uma-lista-de-tarefas-que-vira-um-rpg-e-procuro-testers",
+        "fonte": "TabNews",
+        "data": "2026-12-30T19:16:49+00:00"
+      },
+      {
+        "titulo": "Presidente do Signal alerta que agentes de IA podem acabar com privacidade em aplicativos de mensagens em até dois anos",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/presidente-do-signal-alerta-que-agentes-de-ia-podem-acabar-com-privacidade-em-aplicativos-de-mensagens-em-ate-dois-anos",
+        "fonte": "TabNews",
+        "data": "2026-12-30T19:00:45+00:00"
+      },
+      {
+        "titulo": "PITCH: Criei uma Rede Social de Futebol pouco diferente",
+        "link": "https://www.tabnews.com.br/usnz/pitch-criei-uma-rede-social-de-futebol-pouco-diferente",
+        "fonte": "TabNews",
+        "data": "2026-12-30T18:54:10+00:00"
+      },
+      {
+        "titulo": "Pitch: OpenActionList, listas que transformam conhecimento em ação",
+        "link": "https://www.tabnews.com.br/jamesoliveiramg/pitch-openactionlist-listas-que-transformam-conhecimento-em-acao",
+        "fonte": "TabNews",
+        "data": "2026-12-30T18:34:58+00:00"
+      },
+      {
+        "titulo": "Asus recomenda aposentar 239 notebooks antigos por falha de segurança no driver do touchpad",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/asus-recomenda-aposentar-239-notebooks-antigos-por-falha-de-seguranca-no-driver-do-touchpad",
+        "fonte": "TabNews",
+        "data": "2026-12-30T18:30:45+00:00"
+      },
+      {
+        "titulo": "Um site com 100.000 carros, filtros, buscas e 0 backend",
+        "link": "https://www.tabnews.com.br/johnowl/um-site-com-100-000-carros-filtros-buscas-e-0-backend",
+        "fonte": "TabNews",
+        "data": "2026-12-30T18:24:57+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Creating your own luck in the tech industry with swyx",
+        "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-30T16:11:37+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Helen Toner",
+        "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T12:44:22+00:00"
+      },
+      {
+        "titulo": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+        "link": "https://latent.space/p/ainews-gemini-4-breach/",
+        "fonte": "Latent Space",
+        "data": "2026-12-30T10:40:07+00:00"
+      },
+      {
+        "titulo": "Jarvis",
+        "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T01:28:11+00:00"
+      },
+      {
+        "titulo": "Quoting Amos Wenger",
+        "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T01:19:23+00:00"
+      },
+      {
+        "titulo": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+        "link": "https://tldr.tech/ai/2026-12-30",
+        "fonte": "TLDR AI",
+        "data": "2026-12-30T00:00:00+00:00"
+      },
+      {
+        "titulo": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "link": "https://latent.space/p/dailygram/",
+        "fonte": "Latent Space",
+        "data": "2026-12-29T21:57:06+00:00"
+      },
+      {
+        "titulo": "Datasette video advent calendar retrospective",
+        "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-29T20:24:35+00:00"
+      },
+      {
+        "titulo": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "link": "https://latent.space/p/ainews-declaude/",
+        "fonte": "Latent Space",
+        "data": "2026-12-29T06:27:20+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Gabriele Bartolini: Klio in numbers: backing up a 3 TB PostgreSQL database on Kubernetes",
+        "link": "https://postgr.es/p/9K9",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-30T11:21:01+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two",
+        "link": "https://postgr.es/p/9K7",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-30T02:27:00+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
+        "link": "https://postgr.es/p/9K1",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T18:43:57+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table",
+        "link": "https://postgr.es/p/9J_",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T12:11:21+00:00"
+      },
+      {
+        "titulo": "Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it [VIDEO]",
+        "link": "https://postgr.es/p/9K0",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T08:00:00+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers",
+        "link": "https://postgr.es/p/9JZ",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T06:20:00+00:00"
+      },
+      {
+        "titulo": "Mark Wong: Sizing an OLTP TPC-E-like workload, Part 2",
+        "link": "https://postgr.es/p/9JY",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T05:35:52+00:00"
+      },
+      {
+        "titulo": "Dinesh Kumar: Secure PostgreSQL against brute-force attacks with pgCurfew",
+        "link": "https://postgr.es/p/9J-",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T00:00:00+00:00"
+      }
+    ]
+  }
+}
