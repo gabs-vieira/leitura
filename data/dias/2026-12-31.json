@@ -1,0 +1,154 @@
+{
+  "deep": {
+    "data": "2026-12-31",
+    "titulo": "Announcing external shards in Neki",
+    "link": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "If you've been around long enough, you've probably used the strangler fig pattern to replace an old API. You put a router in front of your current API and over time redirect all traffic to a new one. But you've probably…",
+    "minutos": 4,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
+        "link": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+        "fonte": "Lobsters",
+        "data": "2026-12-31T16:50:12+00:00"
+      },
+      {
+        "titulo": "NetBSD with hardware 3d acceleration is working on the Wii U",
+        "link": "https://mstdn.ca/@jmcneill/117878391142282560",
+        "fonte": "Lobsters",
+        "data": "2026-12-31T16:48:41+00:00"
+      },
+      {
+        "titulo": "Procuro testadores para o meu segundo jogo Android, No Corre (troco testes)",
+        "link": "https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-meu-segundo-jogo-android-no-corre-troco-testes",
+        "fonte": "TabNews",
+        "data": "2026-12-31T16:38:49+00:00"
+      },
+      {
+        "titulo": "Engenheiros da SpaceX são flagrados usando secretamente a IA da Anthropic para treinar o Grok",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/engenheiros-da-spacex-sao-flagrados-usando-secretamente-a-ia-da-anthropic-para-treinar-o-grok",
+        "fonte": "TabNews",
+        "data": "2026-12-31T16:38:45+00:00"
+      },
+      {
+        "titulo": "The Hidden Infrastructure of the Internet",
+        "link": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+        "fonte": "ByteByteGo",
+        "data": "2026-12-31T16:31:08+00:00"
+      },
+      {
+        "titulo": "Pitch: por que duas horas extras a R$ 50 aumentam um orçamento em R$ 133,34?",
+        "link": "https://www.tabnews.com.br/eduardomidas/pitch-por-que-duas-horas-extras-a-r-50-aumentam-um-orcamento-em-r-133-34",
+        "fonte": "TabNews",
+        "data": "2026-12-31T16:18:22+00:00"
+      },
+      {
+        "titulo": "Sysadmins: Just use RSA-4096 and stop caring",
+        "link": "https://just-use-rsa-4096-and-stop-caring.com/",
+        "fonte": "Lobsters",
+        "data": "2026-12-31T16:04:45+00:00"
+      },
+      {
+        "titulo": "Empresa é invadida por “vírus de IA” chinês que rouba chaves de API para se alimentar e atacar outros servidores",
+        "link": "https://www.tabnews.com.br/NewsletterOficial/empresa-e-invadida-por-virus-de-ia-chines-que-rouba-chaves-de-api-para-se-alimentar-e-atacar-outros-servidores",
+        "fonte": "TabNews",
+        "data": "2026-12-31T16:00:35+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+        "link": "https://postgr.es/p/9Kk",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-31T10:38:41+00:00"
+      },
+      {
+        "titulo": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+        "link": "https://postgr.es/p/9Ka",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-31T08:20:28+00:00"
+      },
+      {
+        "titulo": "Gabriele Bartolini: Klio in numbers: backing up a 3 TB PostgreSQL database on Kubernetes",
+        "link": "https://postgr.es/p/9K9",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-30T11:21:01+00:00"
+      },
+      {
+        "titulo": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two",
+        "link": "https://postgr.es/p/9K7",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-30T02:27:00+00:00"
+      },
+      {
+        "titulo": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
+        "link": "https://postgr.es/p/9K1",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-29T18:43:57+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+        "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+        "fonte": "Latent Space",
+        "data": "2026-12-31T06:33:49+00:00"
+      },
+      {
+        "titulo": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+        "link": "https://tldr.tech/ai/2026-12-31",
+        "fonte": "TLDR AI",
+        "data": "2026-12-31T00:00:00+00:00"
+      },
+      {
+        "titulo": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+        "fonte": "Latent Space",
+        "data": "2026-12-30T22:45:31+00:00"
+      },
+      {
+        "titulo": "Quoting Helen Toner",
+        "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T12:44:22+00:00"
+      },
+      {
+        "titulo": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+        "link": "https://latent.space/p/ainews-gemini-4-breach/",
+        "fonte": "Latent Space",
+        "data": "2026-12-30T10:40:07+00:00"
+      },
+      {
+        "titulo": "Jarvis",
+        "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T01:28:11+00:00"
+      },
+      {
+        "titulo": "Quoting Amos Wenger",
+        "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-30T01:19:23+00:00"
+      },
+      {
+        "titulo": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+        "link": "https://tldr.tech/ai/2026-12-30",
+        "fonte": "TLDR AI",
+        "data": "2026-12-30T00:00:00+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Creating your own luck in the tech industry with swyx",
+        "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+        "fonte": "The Pragmatic Engineer",
+        "data": "2026-12-30T16:11:37+00:00"
+      }
+    ]
+  }
+}

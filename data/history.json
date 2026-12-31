@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-31",
+    "titulo": "Announcing external shards in Neki",
+    "link": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+    "fonte": "PlanetScale",
+    "tema": "Databases",
+    "resumo": "If you've been around long enough, you've probably used the strangler fig pattern to replace an old API. You put a router in front of your current API and over time redirect all traffic to a new one. But you've probably…",
+    "minutos": 4,
+    "pergunta": "Se fosse aplicar isso amanhã, qual seria o primeiro passo, e o primeiro risco?"
+  },
+  {
     "data": "2026-12-30",
     "titulo": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
     "link": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
