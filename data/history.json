@@ -1,5 +1,15 @@
 [
   {
+    "data": "2027-01-01",
+    "titulo": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+    "link": "https://latent.space/p/ainews-grok-5/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok…",
+    "minutos": 39,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  {
     "data": "2026-12-31",
     "titulo": "Announcing external shards in Neki",
     "link": "https://planetscale.com/blog/announcing-external-shards-in-neki",

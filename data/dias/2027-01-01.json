@@ -1,0 +1,142 @@
+{
+  "deep": {
+    "data": "2027-01-01",
+    "titulo": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+    "link": "https://latent.space/p/ainews-grok-5/",
+    "fonte": "Latent Space",
+    "tema": "IA",
+    "resumo": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok…",
+    "minutos": 39,
+    "pergunta": "Que conceito do texto você não conseguiria explicar sem consultar? Anote e pesquise."
+  },
+  "news": {
+    "Backend": [
+      {
+        "titulo": "O problema não é lançar. É o primeiro cliente encontrar o erro",
+        "link": "https://www.tabnews.com.br/AndreCosolinQA/o-problema-nao-e-lancar-e-o-primeiro-cliente-encontrar-o-erro",
+        "fonte": "TabNews",
+        "data": "2027-01-01T16:30:59+00:00"
+      },
+      {
+        "titulo": "A Hash Table for Data-Intensive Work",
+        "link": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
+        "fonte": "Lobsters",
+        "data": "2027-01-01T16:26:41+00:00"
+      },
+      {
+        "titulo": "Pitch: ABRID, um jogo de hacking com história, grátis no navegador",
+        "link": "https://www.tabnews.com.br/abrid/pitch-abrid-um-jogo-de-hacking-com-historia-gratis-no-navegador",
+        "fonte": "TabNews",
+        "data": "2027-01-01T16:10:46+00:00"
+      },
+      {
+        "titulo": "Qubes virtio-gpu Technical Preview",
+        "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+        "fonte": "Lobsters",
+        "data": "2027-01-01T15:49:15+00:00"
+      },
+      {
+        "titulo": "Functor, Applicative, Monad",
+        "link": "https://vitez.me/functor-applicative-monad",
+        "fonte": "Lobsters",
+        "data": "2027-01-01T14:13:39+00:00"
+      },
+      {
+        "titulo": "Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp",
+        "link": "https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp",
+        "fonte": "TabNews",
+        "data": "2027-01-01T13:36:36+00:00"
+      },
+      {
+        "titulo": "220 nF em 400 Hz: como testar a conversão de unidades em um cálculo de reatância",
+        "link": "https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia",
+        "fonte": "TabNews",
+        "data": "2027-01-01T13:35:24+00:00"
+      },
+      {
+        "titulo": "Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro",
+        "link": "https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro",
+        "fonte": "TabNews",
+        "data": "2027-01-01T13:16:25+00:00"
+      }
+    ],
+    "Databases": [
+      {
+        "titulo": "Andrei Lepikhov: DuckDB, PostgreSQL and one keynote demo",
+        "link": "https://postgr.es/p/9Kl",
+        "fonte": "Planet PostgreSQL",
+        "data": "2027-01-01T11:59:49+00:00"
+      },
+      {
+        "titulo": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+        "link": "https://postgr.es/p/9Kk",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-31T10:38:41+00:00"
+      },
+      {
+        "titulo": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+        "link": "https://postgr.es/p/9Ka",
+        "fonte": "Planet PostgreSQL",
+        "data": "2026-12-31T08:20:28+00:00"
+      }
+    ],
+    "IA": [
+      {
+        "titulo": "Quoting Ben Collins",
+        "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+        "fonte": "Simon Willison",
+        "data": "2027-01-01T01:39:12+00:00"
+      },
+      {
+        "titulo": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+        "link": "https://tldr.tech/ai/2027-01-01",
+        "fonte": "TLDR AI",
+        "data": "2027-01-01T00:00:00+00:00"
+      },
+      {
+        "titulo": "unkernel",
+        "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-31T23:47:39+00:00"
+      },
+      {
+        "titulo": "Grok 5 and River-1-Base",
+        "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "fonte": "Simon Willison",
+        "data": "2026-12-31T23:33:36+00:00"
+      },
+      {
+        "titulo": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+        "link": "https://latent.space/p/2026-recap/",
+        "fonte": "Latent Space",
+        "data": "2026-12-31T21:37:40+00:00"
+      },
+      {
+        "titulo": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+        "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+        "fonte": "Latent Space",
+        "data": "2026-12-31T06:33:49+00:00"
+      },
+      {
+        "titulo": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+        "link": "https://tldr.tech/ai/2026-12-31",
+        "fonte": "TLDR AI",
+        "data": "2026-12-31T00:00:00+00:00"
+      },
+      {
+        "titulo": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+        "fonte": "Latent Space",
+        "data": "2026-12-30T22:45:31+00:00"
+      }
+    ],
+    "Carreira": [
+      {
+        "titulo": "Moral mazes in big tech companies",
+        "link": "https://seangoedecke.com/moral-mazes/",
+        "fonte": "Sean Goedecke",
+        "data": "2027-01-01T00:00:00+00:00"
+      }
+    ]
+  }
+}
